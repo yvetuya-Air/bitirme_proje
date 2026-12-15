@@ -1,0 +1,1 @@
+import {useCallback,useState} from 'react';export default function useMouseTracking(){const [events,setEvents]=useState([]);const record=useCallback(event=>setEvents(prev=>[...prev,event]),[]);const reset=useCallback(()=>setEvents([]),[]);return {events,record,reset};}

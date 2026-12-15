@@ -1,0 +1,2 @@
+import { translate, translateNode, useLanguage } from '../i18n/index.js';
+import {createContext,useContext} from 'react';import {useSecurityResponse} from '../store/securityResponse';const SecurityContext=createContext(null);export function SecurityProvider({children}){ useLanguage();const value=useSecurityResponse();return <SecurityContext.Provider value={value}>{translateNode(children)}</SecurityContext.Provider>;}export function useSecurityContext(){const value=useContext(SecurityContext);if(!value)throw new Error('SecurityProvider requis');return value;}

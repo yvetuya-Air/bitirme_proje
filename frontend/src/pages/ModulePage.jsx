@@ -1,0 +1,3 @@
+import { translate, translateNode, useLanguage } from '../i18n/index.js';
+import { PageTitle, Panel, Placeholder } from '../components/Panel';
+export default function ModulePage({eyebrow,title,description,endpoint,next}) { useLanguage(); return <><PageTitle eyebrow={eyebrow} title={title} description={description}/><Panel title={translate("État de l’intégration")} subtitle={translate("Structure frontend initialisée")}><Placeholder text={next}/>{translateNode(endpoint && <div className="mt-5 rounded-xl border border-cyan-400/10 bg-cyan-400/[.04] p-4 font-mono text-xs text-cyan-200">{translateNode(endpoint)}</div>)}</Panel></>; }

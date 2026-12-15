@@ -1,0 +1,3622 @@
+{
+  "Loading session…": {
+    "en": "Loading session…",
+    "fr": "Chargement de la session…",
+    "tr": "Oturum yükleniyor…"
+  },
+  "Chargement de la session…": {
+    "en": "Loading session…",
+    "fr": "Chargement de la session…",
+    "tr": "Oturum yükleniyor…"
+  },
+  "Secure sign in": {
+    "en": "Secure sign in",
+    "fr": "Connexion sécurisée",
+    "tr": "Güvenli giriş"
+  },
+  "Connexion sécurisée": {
+    "en": "Secure sign in",
+    "fr": "Connexion sécurisée",
+    "tr": "Güvenli giriş"
+  },
+  "Create an account": {
+    "en": "Create an account",
+    "fr": "Créer un compte",
+    "tr": "Hesap oluştur"
+  },
+  "Créer un compte": {
+    "en": "Create an account",
+    "fr": "Créer un compte",
+    "tr": "Hesap oluştur"
+  },
+  "Authentication via FastAPI": {
+    "en": "Authentication via FastAPI",
+    "fr": "Authentification réelle via FastAPI",
+    "tr": "FastAPI ile kimlik doğrulama"
+  },
+  "Authentification réelle via FastAPI": {
+    "en": "Authentication via FastAPI",
+    "fr": "Authentification réelle via FastAPI",
+    "tr": "FastAPI ile kimlik doğrulama"
+  },
+  "Username": {
+    "en": "Username",
+    "fr": "Nom d’utilisateur",
+    "tr": "Kullanıcı adı"
+  },
+  "Nom d’utilisateur": {
+    "en": "Username",
+    "fr": "Nom d’utilisateur",
+    "tr": "Kullanıcı adı"
+  },
+  "Password": {
+    "en": "Password",
+    "fr": "Mot de passe",
+    "tr": "Şifre"
+  },
+  "Mot de passe": {
+    "en": "Password",
+    "fr": "Mot de passe",
+    "tr": "Şifre"
+  },
+  "Please wait…": {
+    "en": "Please wait…",
+    "fr": "Veuillez patienter…",
+    "tr": "Lütfen bekleyin…"
+  },
+  "Veuillez patienter…": {
+    "en": "Please wait…",
+    "fr": "Veuillez patienter…",
+    "tr": "Lütfen bekleyin…"
+  },
+  "Sign in": {
+    "en": "Sign in",
+    "fr": "Se connecter",
+    "tr": "Giriş yap"
+  },
+  "Se connecter": {
+    "en": "Sign in",
+    "fr": "Se connecter",
+    "tr": "Giriş yap"
+  },
+  "Register": {
+    "en": "Register",
+    "fr": "S’inscrire",
+    "tr": "Kaydol"
+  },
+  "S’inscrire": {
+    "en": "Register",
+    "fr": "S’inscrire",
+    "tr": "Kaydol"
+  },
+  "I already have an account": {
+    "en": "I already have an account",
+    "fr": "J’ai déjà un compte",
+    "tr": "Zaten bir hesabım var"
+  },
+  "J’ai déjà un compte": {
+    "en": "I already have an account",
+    "fr": "J’ai déjà un compte",
+    "tr": "Zaten bir hesabım var"
+  },
+  "Account created. Sign in.": {
+    "en": "Account created. Sign in.",
+    "fr": "Compte créé. Connectez-vous.",
+    "tr": "Hesap oluşturuldu. Giriş yapın."
+  },
+  "Compte créé. Connectez-vous.": {
+    "en": "Account created. Sign in.",
+    "fr": "Compte créé. Connectez-vous.",
+    "tr": "Hesap oluşturuldu. Giriş yapın."
+  },
+  "Dashboard": {
+    "en": "Dashboard",
+    "fr": "Tableau de bord",
+    "tr": "Kontrol paneli"
+  },
+  "Tableau de bord": {
+    "en": "Dashboard",
+    "fr": "Tableau de bord",
+    "tr": "Kontrol paneli"
+  },
+  "Projects & Voting": {
+    "en": "Projects & Voting",
+    "fr": "Projets et votes",
+    "tr": "Projeler ve oylama"
+  },
+  "Projets et votes": {
+    "en": "Projects & Voting",
+    "fr": "Projets et votes",
+    "tr": "Projeler ve oylama"
+  },
+  "Behavioral Security": {
+    "en": "Behavioral Security",
+    "fr": "Sécurité comportementale",
+    "tr": "Davranışsal güvenlik"
+  },
+  "Sécurité comportementale": {
+    "en": "Behavioral Security",
+    "fr": "Sécurité comportementale",
+    "tr": "Davranışsal güvenlik"
+  },
+  "Biometrics": {
+    "en": "Biometrics",
+    "fr": "Biométrie",
+    "tr": "Biyometri"
+  },
+  "Biométrie": {
+    "en": "Biometrics",
+    "fr": "Biométrie",
+    "tr": "Biyometri"
+  },
+  "Mouse Tracking": {
+    "en": "Mouse Tracking",
+    "fr": "Suivi de la souris",
+    "tr": "Fare takibi"
+  },
+  "Suivi de la souris": {
+    "en": "Mouse Tracking",
+    "fr": "Suivi de la souris",
+    "tr": "Fare takibi"
+  },
+  "Identity Verification": {
+    "en": "Identity Verification",
+    "fr": "Vérification d’identité",
+    "tr": "Kimlik doğrulama"
+  },
+  "Vérification d’identité": {
+    "en": "Identity Verification",
+    "fr": "Vérification d’identité",
+    "tr": "Kimlik doğrulama"
+  },
+  "Audit Logs": {
+    "en": "Audit Logs",
+    "fr": "Journaux d’audit",
+    "tr": "Denetim kayıtları"
+  },
+  "Journaux d’audit": {
+    "en": "Audit Logs",
+    "fr": "Journaux d’audit",
+    "tr": "Denetim kayıtları"
+  },
+  "Settings": {
+    "en": "Settings",
+    "fr": "Paramètres",
+    "tr": "Ayarlar"
+  },
+  "Paramètres": {
+    "en": "Settings",
+    "fr": "Paramètres",
+    "tr": "Ayarlar"
+  },
+  "System Status": {
+    "en": "System Status",
+    "fr": "État du système",
+    "tr": "Sistem durumu"
+  },
+  "État du système": {
+    "en": "System Status",
+    "fr": "État du système",
+    "tr": "Sistem durumu"
+  },
+  "About": {
+    "en": "About",
+    "fr": "À propos",
+    "tr": "Hakkında"
+  },
+  "À propos": {
+    "en": "About",
+    "fr": "À propos",
+    "tr": "Hakkında"
+  },
+  "API Tests": {
+    "en": "API Tests",
+    "fr": "Tests API",
+    "tr": "API testleri"
+  },
+  "Tests API": {
+    "en": "API Tests",
+    "fr": "Tests API",
+    "tr": "API testleri"
+  },
+  "WORKSPACE": {
+    "en": "WORKSPACE",
+    "fr": "ESPACE DE TRAVAIL",
+    "tr": "ÇALIŞMA ALANI"
+  },
+  "ESPACE DE TRAVAIL": {
+    "en": "WORKSPACE",
+    "fr": "ESPACE DE TRAVAIL",
+    "tr": "ÇALIŞMA ALANI"
+  },
+  "Security workspace": {
+    "en": "Security workspace",
+    "fr": "Espace de sécurité",
+    "tr": "Güvenlik çalışma alanı"
+  },
+  "Espace de sécurité": {
+    "en": "Security workspace",
+    "fr": "Espace de sécurité",
+    "tr": "Güvenlik çalışma alanı"
+  },
+  "Open menu": {
+    "en": "Open menu",
+    "fr": "Ouvrir le menu",
+    "tr": "Menüyü aç"
+  },
+  "Ouvrir le menu": {
+    "en": "Open menu",
+    "fr": "Ouvrir le menu",
+    "tr": "Menüyü aç"
+  },
+  "Close menu": {
+    "en": "Close menu",
+    "fr": "Fermer le menu",
+    "tr": "Menüyü kapat"
+  },
+  "Fermer le menu": {
+    "en": "Close menu",
+    "fr": "Fermer le menu",
+    "tr": "Menüyü kapat"
+  },
+  "Main navigation": {
+    "en": "Main navigation",
+    "fr": "Navigation principale",
+    "tr": "Ana gezinme"
+  },
+  "Navigation principale": {
+    "en": "Main navigation",
+    "fr": "Navigation principale",
+    "tr": "Ana gezinme"
+  },
+  "SECUREVOTE PLATFORM": {
+    "en": "SECUREVOTE PLATFORM",
+    "fr": "PLATEFORME SECUREVOTE",
+    "tr": "SECUREVOTE PLATFORMU"
+  },
+  "PLATEFORME SECUREVOTE": {
+    "en": "SECUREVOTE PLATFORM",
+    "fr": "PLATEFORME SECUREVOTE",
+    "tr": "SECUREVOTE PLATFORMU"
+  },
+  "Behavioral Security System": {
+    "en": "Behavioral Security System",
+    "fr": "Système de sécurité comportementale",
+    "tr": "Davranışsal güvenlik sistemi"
+  },
+  "Système de sécurité comportementale": {
+    "en": "Behavioral Security System",
+    "fr": "Système de sécurité comportementale",
+    "tr": "Davranışsal güvenlik sistemi"
+  },
+  "Security unverified": {
+    "en": "Security unverified",
+    "fr": "Sécurité non vérifiée",
+    "tr": "Güvenlik doğrulanmadı"
+  },
+  "Sécurité non vérifiée": {
+    "en": "Security unverified",
+    "fr": "Sécurité non vérifiée",
+    "tr": "Güvenlik doğrulanmadı"
+  },
+  "Notifications unavailable": {
+    "en": "Notifications unavailable",
+    "fr": "Notifications non disponibles",
+    "tr": "Bildirimler kullanılamıyor"
+  },
+  "Notifications non disponibles": {
+    "en": "Notifications unavailable",
+    "fr": "Notifications non disponibles",
+    "tr": "Bildirimler kullanılamıyor"
+  },
+  "User": {
+    "en": "User",
+    "fr": "Utilisateur",
+    "tr": "Kullanıcı"
+  },
+  "Utilisateur": {
+    "en": "User",
+    "fr": "Utilisateur",
+    "tr": "Kullanıcı"
+  },
+  "Active JWT session": {
+    "en": "Active JWT session",
+    "fr": "Session JWT active",
+    "tr": "Etkin JWT oturumu"
+  },
+  "Session JWT active": {
+    "en": "Active JWT session",
+    "fr": "Session JWT active",
+    "tr": "Etkin JWT oturumu"
+  },
+  "Sign out": {
+    "en": "Sign out",
+    "fr": "Déconnexion",
+    "tr": "Çıkış yap"
+  },
+  "Déconnexion": {
+    "en": "Sign out",
+    "fr": "Déconnexion",
+    "tr": "Çıkış yap"
+  },
+  "Authenticated workspace. Behavioral verification depends on backend results.": {
+    "en": "Authenticated workspace. Behavioral verification depends on backend results.",
+    "fr": "Espace authentifié. La vérification comportementale dépend des résultats du backend.",
+    "tr": "Kimliği doğrulanmış çalışma alanı. Davranışsal doğrulama sunucu sonuçlarına bağlıdır."
+  },
+  "Espace authentifié. La vérification comportementale dépend des résultats du backend.": {
+    "en": "Authenticated workspace. Behavioral verification depends on backend results.",
+    "fr": "Espace authentifié. La vérification comportementale dépend des résultats du backend.",
+    "tr": "Kimliği doğrulanmış çalışma alanı. Davranışsal doğrulama sunucu sonuçlarına bağlıdır."
+  },
+  "About SecureVote": {
+    "en": "About SecureVote",
+    "fr": "À propos de SecureVote",
+    "tr": "SecureVote hakkında"
+  },
+  "À propos de SecureVote": {
+    "en": "About SecureVote",
+    "fr": "À propos de SecureVote",
+    "tr": "SecureVote hakkında"
+  },
+  "University project on cybersecurity and behavioral biometrics.": {
+    "en": "University project on cybersecurity and behavioral biometrics.",
+    "fr": "Projet universitaire de cybersécurité et biométrie comportementale.",
+    "tr": "Siber güvenlik ve davranışsal biyometri üzerine üniversite projesi."
+  },
+  "Projet universitaire de cybersécurité et biométrie comportementale.": {
+    "en": "University project on cybersecurity and behavioral biometrics.",
+    "fr": "Projet universitaire de cybersécurité et biométrie comportementale.",
+    "tr": "Siber güvenlik ve davranışsal biyometri üzerine üniversite projesi."
+  },
+  "Current scope": {
+    "en": "Current scope",
+    "fr": "Portée actuelle",
+    "tr": "Mevcut kapsam"
+  },
+  "Portée actuelle": {
+    "en": "Current scope",
+    "fr": "Portée actuelle",
+    "tr": "Mevcut kapsam"
+  },
+  "React and FastAPI with JWT authentication. Security decisions and scores must come from the backend. The interface alone does not protect a session.": {
+    "en": "React and FastAPI with JWT authentication. Security decisions and scores must come from the backend. The interface alone does not protect a session.",
+    "fr": "React et FastAPI avec authentification JWT. Les décisions et scores de sécurité doivent provenir du backend. L’interface seule ne protège pas une session.",
+    "tr": "JWT kimlik doğrulaması ile React ve FastAPI. Güvenlik kararları ve puanları sunucudan gelmelidir. Arayüz tek başına oturumu korumaz."
+  },
+  "React et FastAPI avec authentification JWT. Les décisions et scores de sécurité doivent provenir du backend. L’interface seule ne protège pas une session.": {
+    "en": "React and FastAPI with JWT authentication. Security decisions and scores must come from the backend. The interface alone does not protect a session.",
+    "fr": "React et FastAPI avec authentification JWT. Les décisions et scores de sécurité doivent provenir du backend. L’interface seule ne protège pas une session.",
+    "tr": "JWT kimlik doğrulaması ile React ve FastAPI. Güvenlik kararları ve puanları sunucudan gelmelidir. Arayüz tek başına oturumu korumaz."
+  },
+  "Frontend and connection configuration.": {
+    "en": "Frontend and connection configuration.",
+    "fr": "Informations de configuration du frontend et des connexions.",
+    "tr": "Arayüz ve bağlantı yapılandırması."
+  },
+  "Informations de configuration du frontend et des connexions.": {
+    "en": "Frontend and connection configuration.",
+    "fr": "Informations de configuration du frontend et des connexions.",
+    "tr": "Arayüz ve bağlantı yapılandırması."
+  },
+  "API connection": {
+    "en": "API connection",
+    "fr": "Connexion API",
+    "tr": "API bağlantısı"
+  },
+  "Connexion API": {
+    "en": "API connection",
+    "fr": "Connexion API",
+    "tr": "API bağlantısı"
+  },
+  "Development configuration": {
+    "en": "Development configuration",
+    "fr": "Configuration de développement",
+    "tr": "Geliştirme yapılandırması"
+  },
+  "Configuration de développement": {
+    "en": "Development configuration",
+    "fr": "Configuration de développement",
+    "tr": "Geliştirme yapılandırması"
+  },
+  "FastAPI backend": {
+    "en": "FastAPI backend",
+    "fr": "Backend FastAPI",
+    "tr": "FastAPI sunucusu"
+  },
+  "Backend FastAPI": {
+    "en": "FastAPI backend",
+    "fr": "Backend FastAPI",
+    "tr": "FastAPI sunucusu"
+  },
+  "Authentication": {
+    "en": "Authentication",
+    "fr": "Authentification",
+    "tr": "Kimlik doğrulama"
+  },
+  "Authentification": {
+    "en": "Authentication",
+    "fr": "Authentification",
+    "tr": "Kimlik doğrulama"
+  },
+  "Real connection check.": {
+    "en": "Real connection check.",
+    "fr": "Vérification réelle de la connexion au serveur.",
+    "tr": "Sunucu bağlantısını kontrol edin."
+  },
+  "Vérification réelle de la connexion au serveur.": {
+    "en": "Real connection check.",
+    "fr": "Vérification réelle de la connexion au serveur.",
+    "tr": "Sunucu bağlantısını kontrol edin."
+  },
+  "Not checked": {
+    "en": "Not checked",
+    "fr": "Non vérifié",
+    "tr": "Kontrol edilmedi"
+  },
+  "Non vérifié": {
+    "en": "Not checked",
+    "fr": "Non vérifié",
+    "tr": "Kontrol edilmedi"
+  },
+  "FastAPI reachable — GET /health and GET /projects/ succeeded": {
+    "en": "FastAPI reachable — GET /health and GET /projects/ succeeded",
+    "fr": "FastAPI accessible — GET /health et GET /projects/ réussis",
+    "tr": "FastAPI erişilebilir — GET /health ve GET /projects/ başarılı"
+  },
+  "FastAPI accessible — GET /health et GET /projects/ réussis": {
+    "en": "FastAPI reachable — GET /health and GET /projects/ succeeded",
+    "fr": "FastAPI accessible — GET /health et GET /projects/ réussis",
+    "tr": "FastAPI erişilebilir — GET /health ve GET /projects/ başarılı"
+  },
+  "Check server": {
+    "en": "Check server",
+    "fr": "Vérifier le serveur",
+    "tr": "Sunucuyu kontrol et"
+  },
+  "Vérifier le serveur": {
+    "en": "Check server",
+    "fr": "Vérifier le serveur",
+    "tr": "Sunucuyu kontrol et"
+  },
+  "Checking…": {
+    "en": "Checking…",
+    "fr": "Vérification…",
+    "tr": "Kontrol ediliyor…"
+  },
+  "Vérification…": {
+    "en": "Checking…",
+    "fr": "Vérification…",
+    "tr": "Kontrol ediliyor…"
+  },
+  "Unavailable": {
+    "en": "Unavailable",
+    "fr": "Non disponible",
+    "tr": "Kullanılamıyor"
+  },
+  "Non disponible": {
+    "en": "Unavailable",
+    "fr": "Non disponible",
+    "tr": "Kullanılamıyor"
+  },
+  "No activity collected": {
+    "en": "No activity collected",
+    "fr": "Aucune activité collectée",
+    "tr": "Etkinlik toplanmadı"
+  },
+  "Aucune activité collectée": {
+    "en": "No activity collected",
+    "fr": "Aucune activité collectée",
+    "tr": "Etkinlik toplanmadı"
+  },
+  "Timestamp": {
+    "en": "Timestamp",
+    "fr": "Horodatage",
+    "tr": "Zaman damgası"
+  },
+  "Horodatage": {
+    "en": "Timestamp",
+    "fr": "Horodatage",
+    "tr": "Zaman damgası"
+  },
+  "Event": {
+    "en": "Event",
+    "fr": "Événement",
+    "tr": "Olay"
+  },
+  "Événement": {
+    "en": "Event",
+    "fr": "Événement",
+    "tr": "Olay"
+  },
+  "Type": {
+    "en": "Type",
+    "fr": "Type",
+    "tr": "Tür"
+  },
+  "Device": {
+    "en": "Device",
+    "fr": "Appareil",
+    "tr": "Cihaz"
+  },
+  "Appareil": {
+    "en": "Device",
+    "fr": "Appareil",
+    "tr": "Cihaz"
+  },
+  "Risk Level": {
+    "en": "Risk Level",
+    "fr": "Niveau de risque",
+    "tr": "Risk düzeyi"
+  },
+  "Niveau de risque": {
+    "en": "Risk level",
+    "fr": "Niveau de risque",
+    "tr": "Risk düzeyi"
+  },
+  "Confidence": {
+    "en": "Confidence",
+    "fr": "Confiance",
+    "tr": "Güven"
+  },
+  "Confiance": {
+    "en": "Confidence",
+    "fr": "Confiance",
+    "tr": "Güven"
+  },
+  "Status": {
+    "en": "Status",
+    "fr": "État",
+    "tr": "Durum"
+  },
+  "État": {
+    "en": "Status",
+    "fr": "État",
+    "tr": "Durum"
+  },
+  "All": {
+    "en": "All",
+    "fr": "Tous",
+    "tr": "Tümü"
+  },
+  "Tous": {
+    "en": "All",
+    "fr": "Tous",
+    "tr": "Tümü"
+  },
+  "Keyboard": {
+    "en": "Keyboard",
+    "fr": "Clavier",
+    "tr": "Klavye"
+  },
+  "Clavier": {
+    "en": "Keyboard",
+    "fr": "Clavier",
+    "tr": "Klavye"
+  },
+  "Mouse": {
+    "en": "Mouse",
+    "fr": "Souris",
+    "tr": "Fare"
+  },
+  "Souris": {
+    "en": "Mouse",
+    "fr": "Souris",
+    "tr": "Fare"
+  },
+  "Security": {
+    "en": "Security",
+    "fr": "Sécurité",
+    "tr": "Güvenlik"
+  },
+  "Sécurité": {
+    "en": "Security",
+    "fr": "Sécurité",
+    "tr": "Güvenlik"
+  },
+  "Recorded events": {
+    "en": "Recorded events",
+    "fr": "Événements enregistrés",
+    "tr": "Kaydedilen olaylar"
+  },
+  "Événements enregistrés": {
+    "en": "Recorded events",
+    "fr": "Événements enregistrés",
+    "tr": "Kaydedilen olaylar"
+  },
+  "Local session, maximum 500": {
+    "en": "Local session, maximum 500",
+    "fr": "Session locale, maximum 500",
+    "tr": "Yerel oturum, en fazla 500"
+  },
+  "Session locale, maximum 500": {
+    "en": "Local session, maximum 500",
+    "fr": "Session locale, maximum 500",
+    "tr": "Yerel oturum, en fazla 500"
+  },
+  "Filtered events": {
+    "en": "Filtered events",
+    "fr": "Événements filtrés",
+    "tr": "Filtrelenen olaylar"
+  },
+  "Événements filtrés": {
+    "en": "Filtered events",
+    "fr": "Événements filtrés",
+    "tr": "Filtrelenen olaylar"
+  },
+  "Based on active filters": {
+    "en": "Based on active filters",
+    "fr": "Selon les filtres actifs",
+    "tr": "Etkin filtrelere göre"
+  },
+  "Selon les filtres actifs": {
+    "en": "Based on active filters",
+    "fr": "Selon les filtres actifs",
+    "tr": "Etkin filtrelere göre"
+  },
+  "Backend audit feed": {
+    "en": "Backend audit feed",
+    "fr": "Flux d’audit du backend",
+    "tr": "Sunucu denetim akışı"
+  },
+  "Flux d’audit du backend": {
+    "en": "Backend audit feed",
+    "fr": "Flux d’audit du backend",
+    "tr": "Sunucu denetim akışı"
+  },
+  "No GET /audit-logs endpoint announced": {
+    "en": "No GET /audit-logs endpoint announced",
+    "fr": "Aucun endpoint GET /audit-logs annoncé",
+    "tr": "GET /audit-logs uç noktası bildirilmedi"
+  },
+  "Aucun endpoint GET /audit-logs annoncé": {
+    "en": "No GET /audit-logs endpoint announced",
+    "fr": "Aucun endpoint GET /audit-logs annoncé",
+    "tr": "GET /audit-logs uç noktası bildirilmedi"
+  },
+  "Security Events": {
+    "en": "Security Events",
+    "fr": "Événements de sécurité",
+    "tr": "Güvenlik olayları"
+  },
+  "Événements de sécurité": {
+    "en": "Security Events",
+    "fr": "Événements de sécurité",
+    "tr": "Güvenlik olayları"
+  },
+  "Risk alerts and scores are not artificially generated.": {
+    "en": "Risk alerts and scores are not artificially generated.",
+    "fr": "Les alertes de risque et les scores ne sont pas calculés artificiellement.",
+    "tr": "Risk uyarıları ve puanları yapay olarak üretilmez."
+  },
+  "Les alertes de risque et les scores ne sont pas calculés artificiellement.": {
+    "en": "Risk alerts and scores are not artificially generated.",
+    "fr": "Les alertes de risque et les scores ne sont pas calculés artificiellement.",
+    "tr": "Risk uyarıları ve puanları yapay olarak üretilmez."
+  },
+  "Export Logs CSV": {
+    "en": "Export Logs CSV",
+    "fr": "Exporter les journaux CSV",
+    "tr": "Kayıtları CSV olarak dışa aktar"
+  },
+  "Exporter les journaux CSV": {
+    "en": "Export Logs CSV",
+    "fr": "Exporter les journaux CSV",
+    "tr": "Kayıtları CSV olarak dışa aktar"
+  },
+  "Filter by type": {
+    "en": "Filter by type",
+    "fr": "Filtrer par type",
+    "tr": "Türe göre filtrele"
+  },
+  "Filtrer par type": {
+    "en": "Filter by type",
+    "fr": "Filtrer par type",
+    "tr": "Türe göre filtrele"
+  },
+  "Search events": {
+    "en": "Search events",
+    "fr": "Rechercher des événements",
+    "tr": "Olay ara"
+  },
+  "Rechercher des événements": {
+    "en": "Search events",
+    "fr": "Rechercher des événements",
+    "tr": "Olay ara"
+  },
+  "Search events...": {
+    "en": "Search events...",
+    "fr": "Rechercher des événements...",
+    "tr": "Olay ara..."
+  },
+  "Rechercher des événements...": {
+    "en": "Search events...",
+    "fr": "Rechercher des événements...",
+    "tr": "Olay ara..."
+  },
+  "Risk level": {
+    "en": "Risk level",
+    "fr": "Niveau de risque",
+    "tr": "Risk düzeyi"
+  },
+  "Failed": {
+    "en": "Failed",
+    "fr": "Échec",
+    "tr": "Başarısız"
+  },
+  "Échec": {
+    "en": "Failed",
+    "fr": "Échec",
+    "tr": "Başarısız"
+  },
+  "Previous": {
+    "en": "Previous",
+    "fr": "Précédent",
+    "tr": "Önceki"
+  },
+  "Précédent": {
+    "en": "Previous",
+    "fr": "Précédent",
+    "tr": "Önceki"
+  },
+  "Next": {
+    "en": "Next",
+    "fr": "Suivant",
+    "tr": "Sonraki"
+  },
+  "Suivant": {
+    "en": "Next",
+    "fr": "Suivant",
+    "tr": "Sonraki"
+  },
+  "0 results": {
+    "en": "0 results",
+    "fr": "0 résultat",
+    "tr": "0 sonuç"
+  },
+  "0 résultat": {
+    "en": "0 results",
+    "fr": "0 résultat",
+    "tr": "0 sonuç"
+  },
+  "No matching events. Start a Behavioral Security session to create local audit entries.": {
+    "en": "No matching events. Start a Behavioral Security session to create local audit entries.",
+    "fr": "Aucun événement correspondant. Démarrez une session dans Behavioral Security pour créer des entrées d'audit locales.",
+    "tr": "Eşleşen olay yok. Yerel denetim kayıtları oluşturmak için davranışsal güvenlik oturumu başlatın."
+  },
+  "Aucun événement correspondant. Démarrez une session dans Behavioral Security pour créer des entrées d'audit locales.": {
+    "en": "No matching events. Start a Behavioral Security session to create local audit entries.",
+    "fr": "Aucun événement correspondant. Démarrez une session dans Behavioral Security pour créer des entrées d'audit locales.",
+    "tr": "Eşleşen olay yok. Yerel denetim kayıtları oluşturmak için davranışsal güvenlik oturumu başlatın."
+  },
+  "Events observed in this browser session. Filter, search and export available operations.": {
+    "en": "Events observed in this browser session. Filter, search and export available operations.",
+    "fr": "Journal des événements observés dans cette session du navigateur. Filtrez, recherchez et exportez les opérations disponibles.",
+    "tr": "Bu tarayıcı oturumunda gözlemlenen olaylar. İşlemleri filtreleyin, arayın ve dışa aktarın."
+  },
+  "Journal des événements observés dans cette session du navigateur. Filtrez, recherchez et exportez les opérations disponibles.": {
+    "en": "Events observed in this browser session. Filter, search and export available operations.",
+    "fr": "Journal des événements observés dans cette session du navigateur. Filtrez, recherchez et exportez les opérations disponibles.",
+    "tr": "Bu tarayıcı oturumunda gözlemlenen olaylar. İşlemleri filtreleyin, arayın ve dışa aktarın."
+  },
+  "Only session lifecycle and API submissions are logged here. Risk levels, confidence scores, authentication events and historical audits require additional backend data. Logs stay in memory and disappear on reload.": {
+    "en": "Only session lifecycle and API submissions are logged here. Risk levels, confidence scores, authentication events and historical audits require additional backend data. Logs stay in memory and disappear on reload.",
+    "fr": "Seuls les événements de cycle de session et d'envoi API sont journalisés ici. Les niveaux de risque, les scores de confiance, les événements d'authentification et les audits historiques nécessitent des données supplémentaires du backend. Les journaux sont conservés uniquement en mémoire et disparaissent au rechargement.",
+    "tr": "Burada yalnızca oturum yaşam döngüsü ve API gönderimleri kaydedilir. Risk düzeyleri, güven puanları, kimlik doğrulama olayları ve geçmiş denetimler ek sunucu verileri gerektirir. Kayıtlar bellekte tutulur ve sayfa yenilendiğinde silinir."
+  },
+  "Seuls les événements de cycle de session et d'envoi API sont journalisés ici. Les niveaux de risque, les scores de confiance, les événements d'authentification et les audits historiques nécessitent des données supplémentaires du backend. Les journaux sont conservés uniquement en mémoire et disparaissent au rechargement.": {
+    "en": "Only session lifecycle and API submissions are logged here. Risk levels, confidence scores, authentication events and historical audits require additional backend data. Logs stay in memory and disappear on reload.",
+    "fr": "Seuls les événements de cycle de session et d'envoi API sont journalisés ici. Les niveaux de risque, les scores de confiance, les événements d'authentification et les audits historiques nécessitent des données supplémentaires du backend. Les journaux sont conservés uniquement en mémoire et disparaissent au rechargement.",
+    "tr": "Burada yalnızca oturum yaşam döngüsü ve API gönderimleri kaydedilir. Risk düzeyleri, güven puanları, kimlik doğrulama olayları ve geçmiş denetimler ek sunucu verileri gerektirir. Kayıtlar bellekte tutulur ve sayfa yenilendiğinde silinir."
+  },
+  "Keyboard Behavioral Biometrics": {
+    "en": "Keyboard Behavioral Biometrics",
+    "fr": "Biométrie comportementale du clavier",
+    "tr": "Klavye davranışsal biyometrisi"
+  },
+  "Biométrie comportementale du clavier": {
+    "en": "Keyboard Behavioral Biometrics",
+    "fr": "Biométrie comportementale du clavier",
+    "tr": "Klavye davranışsal biyometrisi"
+  },
+  "Experimental typing dynamics analysis, without identity recognition at this stage.": {
+    "en": "Experimental typing dynamics analysis, without identity recognition at this stage.",
+    "fr": "Analyse expérimentale de la dynamique de frappe, sans reconnaissance d'identité à ce stade.",
+    "tr": "Bu aşamada kimlik tanıma olmadan deneysel yazma dinamiği analizi."
+  },
+  "Analyse expérimentale de la dynamique de frappe, sans reconnaissance d'identité à ce stade.": {
+    "en": "Experimental typing dynamics analysis, without identity recognition at this stage.",
+    "fr": "Analyse expérimentale de la dynamique de frappe, sans reconnaissance d'identité à ce stade.",
+    "tr": "Bu aşamada kimlik tanıma olmadan deneysel yazma dinamiği analizi."
+  },
+  "Security Score": {
+    "en": "Security Score",
+    "fr": "Score de sécurité",
+    "tr": "Güvenlik puanı"
+  },
+  "Score de sécurité": {
+    "en": "Security Score",
+    "fr": "Score de sécurité",
+    "tr": "Güvenlik puanı"
+  },
+  "Score not provided by FastAPI": {
+    "en": "Score not provided by FastAPI",
+    "fr": "Score non fourni par FastAPI",
+    "tr": "FastAPI puan sağlamadı"
+  },
+  "Score non fourni par FastAPI": {
+    "en": "Score not provided by FastAPI",
+    "fr": "Score non fourni par FastAPI",
+    "tr": "FastAPI puan sağlamadı"
+  },
+  "Behavioral Confidence": {
+    "en": "Behavioral Confidence",
+    "fr": "Confiance comportementale",
+    "tr": "Davranışsal güven"
+  },
+  "Confiance comportementale": {
+    "en": "Behavior Confidence",
+    "fr": "Confiance comportementale",
+    "tr": "Davranış güveni"
+  },
+  "Score unavailable": {
+    "en": "Score unavailable",
+    "fr": "Score non disponible",
+    "tr": "Puan kullanılamıyor"
+  },
+  "Score non disponible": {
+    "en": "Score unavailable",
+    "fr": "Score non disponible",
+    "tr": "Puan kullanılamıyor"
+  },
+  "Last score returned by FastAPI": {
+    "en": "Last score returned by FastAPI",
+    "fr": "Dernier score retourné par FastAPI",
+    "tr": "FastAPI tarafından döndürülen son puan"
+  },
+  "Dernier score retourné par FastAPI": {
+    "en": "Last score returned by FastAPI",
+    "fr": "Dernier score retourné par FastAPI",
+    "tr": "FastAPI tarafından döndürülen son puan"
+  },
+  "Keyboard Confidence": {
+    "en": "Keyboard Confidence",
+    "fr": "Confiance clavier",
+    "tr": "Klavye güveni"
+  },
+  "Confiance clavier": {
+    "en": "Keyboard Confidence",
+    "fr": "Confiance clavier",
+    "tr": "Klavye güveni"
+  },
+  "No keyboard verification score": {
+    "en": "No keyboard verification score",
+    "fr": "Aucun score de vérification clavier",
+    "tr": "Klavye doğrulama puanı yok"
+  },
+  "Aucun score de vérification clavier": {
+    "en": "No keyboard verification score",
+    "fr": "Aucun score de vérification clavier",
+    "tr": "Klavye doğrulama puanı yok"
+  },
+  "Mouse Confidence": {
+    "en": "Mouse Confidence",
+    "fr": "Confiance souris",
+    "tr": "Fare güveni"
+  },
+  "Confiance souris": {
+    "en": "Mouse Confidence",
+    "fr": "Confiance souris",
+    "tr": "Fare güveni"
+  },
+  "No mouse verification score": {
+    "en": "No mouse verification score",
+    "fr": "Aucun score de vérification souris",
+    "tr": "Fare doğrulama puanı yok"
+  },
+  "Aucun score de vérification souris": {
+    "en": "No mouse verification score",
+    "fr": "Aucun score de vérification souris",
+    "tr": "Fare doğrulama puanı yok"
+  },
+  "Session Status": {
+    "en": "Session Status",
+    "fr": "État de la session",
+    "tr": "Oturum durumu"
+  },
+  "État de la session": {
+    "en": "Session Status",
+    "fr": "État de la session",
+    "tr": "Oturum durumu"
+  },
+  "Explicit state returned by FastAPI": {
+    "en": "Explicit state returned by FastAPI",
+    "fr": "État explicite renvoyé par FastAPI",
+    "tr": "FastAPI tarafından döndürülen açık durum"
+  },
+  "État explicite renvoyé par FastAPI": {
+    "en": "Explicit state returned by FastAPI",
+    "fr": "État explicite renvoyé par FastAPI",
+    "tr": "FastAPI tarafından döndürülen açık durum"
+  },
+  "Number of Events": {
+    "en": "Number of Events",
+    "fr": "Nombre d’événements",
+    "tr": "Olay sayısı"
+  },
+  "Nombre d’événements": {
+    "en": "Number of Events",
+    "fr": "Nombre d’événements",
+    "tr": "Olay sayısı"
+  },
+  "Events received by FastAPI": {
+    "en": "Events received by FastAPI",
+    "fr": "Événements reçus par FastAPI",
+    "tr": "FastAPI tarafından alınan olaylar"
+  },
+  "Événements reçus par FastAPI": {
+    "en": "Events received by FastAPI",
+    "fr": "Événements reçus par FastAPI",
+    "tr": "FastAPI tarafından alınan olaylar"
+  },
+  "Suspicious Events": {
+    "en": "Suspicious Events",
+    "fr": "Événements suspects",
+    "tr": "Şüpheli olaylar"
+  },
+  "Événements suspects": {
+    "en": "Suspicious Events",
+    "fr": "Événements suspects",
+    "tr": "Şüpheli olaylar"
+  },
+  "Anomaly detection unavailable": {
+    "en": "Anomaly detection unavailable",
+    "fr": "Détection d’anomalies non disponible",
+    "tr": "Anomali tespiti kullanılamıyor"
+  },
+  "Détection d’anomalies non disponible": {
+    "en": "Anomaly detection unavailable",
+    "fr": "Détection d’anomalies non disponible",
+    "tr": "Anomali tespiti kullanılamıyor"
+  },
+  "Last Verification": {
+    "en": "Last Verification",
+    "fr": "Dernière vérification",
+    "tr": "Son doğrulama"
+  },
+  "Dernière vérification": {
+    "en": "Last Verification",
+    "fr": "Dernière vérification",
+    "tr": "Son doğrulama"
+  },
+  "No historical verification API": {
+    "en": "No historical verification API",
+    "fr": "Aucune API de vérification historique",
+    "tr": "Geçmiş doğrulama API’si yok"
+  },
+  "Aucune API de vérification historique": {
+    "en": "No historical verification API",
+    "fr": "Aucune API de vérification historique",
+    "tr": "Geçmiş doğrulama API’si yok"
+  },
+  "Security Dashboard": {
+    "en": "Security Dashboard",
+    "fr": "Tableau de bord de sécurité",
+    "tr": "Güvenlik kontrol paneli"
+  },
+  "Tableau de bord de sécurité": {
+    "en": "Security Dashboard",
+    "fr": "Tableau de bord de sécurité",
+    "tr": "Güvenlik kontrol paneli"
+  },
+  "Multimodal behavioral monitoring. Measurements come from the browser session; no security scores are invented.": {
+    "en": "Multimodal behavioral monitoring. Measurements come from the browser session; no security scores are invented.",
+    "fr": "Supervision comportementale multimodale. Les mesures affichées proviennent de la session du navigateur ; aucun score de sécurité n’est inventé.",
+    "tr": "Çok modlu davranış izleme. Ölçümler tarayıcı oturumundan gelir; güvenlik puanları uydurulmaz."
+  },
+  "Supervision comportementale multimodale. Les mesures affichées proviennent de la session du navigateur ; aucun score de sécurité n’est inventé.": {
+    "en": "Multimodal behavioral monitoring. Measurements come from the browser session; no security scores are invented.",
+    "fr": "Supervision comportementale multimodale. Les mesures affichées proviennent de la session du navigateur ; aucun score de sécurité n’est inventé.",
+    "tr": "Çok modlu davranış izleme. Ölçümler tarayıcı oturumundan gelir; güvenlik puanları uydurulmaz."
+  },
+  "Behavioral security overview": {
+    "en": "Behavioral security overview",
+    "fr": "Vue d’ensemble de la sécurité comportementale",
+    "tr": "Davranışsal güvenliğe genel bakış"
+  },
+  "Vue d’ensemble de la sécurité comportementale": {
+    "en": "Behavioral security overview",
+    "fr": "Vue d’ensemble de la sécurité comportementale",
+    "tr": "Davranışsal güvenliğe genel bakış"
+  },
+  "Interaction monitoring": {
+    "en": "Interaction monitoring",
+    "fr": "Surveillance des interactions",
+    "tr": "Etkileşim izleme"
+  },
+  "Surveillance des interactions": {
+    "en": "Interaction monitoring",
+    "fr": "Surveillance des interactions",
+    "tr": "Etkileşim izleme"
+  },
+  "No active session. Start a keyboard + mouse test.": {
+    "en": "No active session. Start a keyboard + mouse test.",
+    "fr": "Aucune session active. Lancez un test clavier + souris.",
+    "tr": "Etkin oturum yok. Klavye ve fare testi başlatın."
+  },
+  "Aucune session active. Lancez un test clavier + souris.": {
+    "en": "No active session. Start a keyboard + mouse test.",
+    "fr": "Aucune session active. Lancez un test clavier + souris.",
+    "tr": "Etkin oturum yok. Klavye ve fare testi başlatın."
+  },
+  "Open collection": {
+    "en": "Open collection",
+    "fr": "Ouvrir la collecte",
+    "tr": "Veri toplamayı aç"
+  },
+  "Ouvrir la collecte": {
+    "en": "Open collection",
+    "fr": "Ouvrir la collecte",
+    "tr": "Veri toplamayı aç"
+  },
+  "Behavioral Confidence Over Time": {
+    "en": "Behavioral Confidence Over Time",
+    "fr": "Évolution de la confiance comportementale",
+    "tr": "Zaman içinde davranışsal güven"
+  },
+  "Évolution de la confiance comportementale": {
+    "en": "Behavioral Confidence Over Time",
+    "fr": "Évolution de la confiance comportementale",
+    "tr": "Zaman içinde davranışsal güven"
+  },
+  "Chart reserved for scores returned by the future verification engine": {
+    "en": "Chart reserved for scores returned by the future verification engine",
+    "fr": "Courbe réservée aux scores retournés par le futur moteur de vérification",
+    "tr": "Gelecekteki doğrulama motorunun puanları için ayrılan grafik"
+  },
+  "Courbe réservée aux scores retournés par le futur moteur de vérification": {
+    "en": "Chart reserved for scores returned by the future verification engine",
+    "fr": "Courbe réservée aux scores retournés par le futur moteur de vérification",
+    "tr": "Gelecekteki doğrulama motorunun puanları için ayrılan grafik"
+  },
+  "Confidence data unavailable: no current endpoint provides a score time series. A chart will appear when a real source is available.": {
+    "en": "Confidence data unavailable: no current endpoint provides a score time series. A chart will appear when a real source is available.",
+    "fr": "Données de confiance indisponibles : aucun endpoint actuel ne fournit une série temporelle de scores. Un graphique de confiance sera affiché dès qu’une source réelle sera disponible.",
+    "tr": "Güven verileri kullanılamıyor: mevcut uç noktalar puan zaman serisi sağlamıyor. Gerçek veri kaynağı kullanılabilir olduğunda grafik gösterilir."
+  },
+  "Données de confiance indisponibles : aucun endpoint actuel ne fournit une série temporelle de scores. Un graphique de confiance sera affiché dès qu’une source réelle sera disponible.": {
+    "en": "Confidence data unavailable: no current endpoint provides a score time series. A chart will appear when a real source is available.",
+    "fr": "Données de confiance indisponibles : aucun endpoint actuel ne fournit une série temporelle de scores. Un graphique de confiance sera affiché dès qu’une source réelle sera disponible.",
+    "tr": "Güven verileri kullanılamıyor: mevcut uç noktalar puan zaman serisi sağlamıyor. Gerçek veri kaynağı kullanılabilir olduğunda grafik gösterilir."
+  },
+  "Session details": {
+    "en": "Session details",
+    "fr": "Détails de la session",
+    "tr": "Oturum ayrıntıları"
+  },
+  "Détails de la session": {
+    "en": "Session details",
+    "fr": "Détails de la session",
+    "tr": "Oturum ayrıntıları"
+  },
+  "Local dual-modal session statistics": {
+    "en": "Local dual-modal session statistics",
+    "fr": "Statistiques locales de la session duale",
+    "tr": "Yerel çift modlu oturum istatistikleri"
+  },
+  "Statistiques locales de la session duale": {
+    "en": "Local dual-modal session statistics",
+    "fr": "Statistiques locales de la session duale",
+    "tr": "Yerel çift modlu oturum istatistikleri"
+  },
+  "Typing Speed": {
+    "en": "Typing Speed",
+    "fr": "Vitesse de frappe",
+    "tr": "Yazma hızı"
+  },
+  "Vitesse de frappe": {
+    "en": "Typing Speed",
+    "fr": "Vitesse de frappe",
+    "tr": "Yazma hızı"
+  },
+  "Typing Rhythm": {
+    "en": "Typing Rhythm",
+    "fr": "Rythme de frappe",
+    "tr": "Yazma ritmi"
+  },
+  "Rythme de frappe": {
+    "en": "Typing Rhythm",
+    "fr": "Rythme de frappe",
+    "tr": "Yazma ritmi"
+  },
+  "Mouse Speed": {
+    "en": "Mouse Speed",
+    "fr": "Vitesse de la souris",
+    "tr": "Fare hızı"
+  },
+  "Vitesse de la souris": {
+    "en": "Mouse Speed",
+    "fr": "Vitesse de la souris",
+    "tr": "Fare hızı"
+  },
+  "Mouse distance": {
+    "en": "Mouse distance",
+    "fr": "Distance souris",
+    "tr": "Fare mesafesi"
+  },
+  "Distance souris": {
+    "en": "Mouse distance",
+    "fr": "Distance souris",
+    "tr": "Fare mesafesi"
+  },
+  "Clicks": {
+    "en": "Clicks",
+    "fr": "Clics",
+    "tr": "Tıklamalar"
+  },
+  "Clics": {
+    "en": "Clicks",
+    "fr": "Clics",
+    "tr": "Tıklamalar"
+  },
+  "Keyboard Activity": {
+    "en": "Keyboard Activity",
+    "fr": "Activité du clavier",
+    "tr": "Klavye etkinliği"
+  },
+  "Activité du clavier": {
+    "en": "Keyboard Activity",
+    "fr": "Activité du clavier",
+    "tr": "Klavye etkinliği"
+  },
+  "Key presses per second": {
+    "en": "Key presses per second",
+    "fr": "Nombre d’appuis par seconde",
+    "tr": "Saniyedeki tuş basımı"
+  },
+  "Nombre d’appuis par seconde": {
+    "en": "Key presses per second",
+    "fr": "Nombre d’appuis par seconde",
+    "tr": "Saniyedeki tuş basımı"
+  },
+  "Mouse Activity": {
+    "en": "Mouse Activity",
+    "fr": "Activité de la souris",
+    "tr": "Fare etkinliği"
+  },
+  "Activité de la souris": {
+    "en": "Mouse Activity",
+    "fr": "Activité de la souris",
+    "tr": "Fare etkinliği"
+  },
+  "Movements per second": {
+    "en": "Movements per second",
+    "fr": "Nombre de mouvements par seconde",
+    "tr": "Saniyedeki hareket sayısı"
+  },
+  "Nombre de mouvements par seconde": {
+    "en": "Movements per second",
+    "fr": "Nombre de mouvements par seconde",
+    "tr": "Saniyedeki hareket sayısı"
+  },
+  "Recent server events": {
+    "en": "Recent server events",
+    "fr": "Derniers événements consignés côté serveur",
+    "tr": "Son sunucu olayları"
+  },
+  "Derniers événements consignés côté serveur": {
+    "en": "Recent server events",
+    "fr": "Derniers événements consignés côté serveur",
+    "tr": "Son sunucu olayları"
+  },
+  "No logs loaded from FastAPI.": {
+    "en": "No logs loaded from FastAPI.",
+    "fr": "Aucun journal chargé depuis FastAPI.",
+    "tr": "FastAPI’den kayıt yüklenmedi."
+  },
+  "Aucun journal chargé depuis FastAPI.": {
+    "en": "No logs loaded from FastAPI.",
+    "fr": "Aucun journal chargé depuis FastAPI.",
+    "tr": "FastAPI’den kayıt yüklenmedi."
+  },
+  "FastAPI projects": {
+    "en": "FastAPI projects",
+    "fr": "Projets FastAPI",
+    "tr": "FastAPI projeleri"
+  },
+  "Projets FastAPI": {
+    "en": "FastAPI projects",
+    "fr": "Projets FastAPI",
+    "tr": "FastAPI projeleri"
+  },
+  "GET /projects/ (real network connection)": {
+    "en": "GET /projects/ (real network connection)",
+    "fr": "GET /projects/ (connexion réseau réelle)",
+    "tr": "GET /projects/ (gerçek ağ bağlantısı)"
+  },
+  "GET /projects/ (connexion réseau réelle)": {
+    "en": "GET /projects/ (real network connection)",
+    "fr": "GET /projects/ (connexion réseau réelle)",
+    "tr": "GET /projects/ (gerçek ağ bağlantısı)"
+  },
+  "Refresh": {
+    "en": "Refresh",
+    "fr": "Actualiser",
+    "tr": "Yenile"
+  },
+  "Actualiser": {
+    "en": "Refresh",
+    "fr": "Actualiser",
+    "tr": "Yenile"
+  },
+  "Loading projects…": {
+    "en": "Loading projects…",
+    "fr": "Chargement des projets…",
+    "tr": "Projeler yükleniyor…"
+  },
+  "Chargement des projets…": {
+    "en": "Loading projects…",
+    "fr": "Chargement des projets…",
+    "tr": "Projeler yükleniyor…"
+  },
+  "No projects available.": {
+    "en": "No projects available.",
+    "fr": "Aucun projet disponible.",
+    "tr": "Kullanılabilir proje yok."
+  },
+  "Aucun projet disponible.": {
+    "en": "No projects available.",
+    "fr": "Aucun projet disponible.",
+    "tr": "Kullanılabilir proje yok."
+  },
+  "Session measurements do not persist after a full reload. Raw keyboard and mouse samples are not stored on the Dashboard. “Active” does not imply that the session is protected or authenticated.": {
+    "en": "Session measurements do not persist after a full reload. Raw keyboard and mouse samples are not stored on the Dashboard. “Active” does not imply that the session is protected or authenticated.",
+    "fr": "Les mesures de session ne persistent pas après un rechargement complet. Les échantillons bruts de saisie et de souris ne sont pas sauvegardés sur le Dashboard. « Active » n’implique pas que la session est protégée ou authentifiée.",
+    "tr": "Oturum ölçümleri sayfa yenilendiğinde korunmaz. Ham klavye ve fare örnekleri kontrol panelinde saklanmaz. “Etkin” olması oturumun korunduğu veya kimliğinin doğrulandığı anlamına gelmez."
+  },
+  "Les mesures de session ne persistent pas après un rechargement complet. Les échantillons bruts de saisie et de souris ne sont pas sauvegardés sur le Dashboard. « Active » n’implique pas que la session est protégée ou authentifiée.": {
+    "en": "Session measurements do not persist after a full reload. Raw keyboard and mouse samples are not stored on the Dashboard. “Active” does not imply that the session is protected or authenticated.",
+    "fr": "Les mesures de session ne persistent pas après un rechargement complet. Les échantillons bruts de saisie et de souris ne sont pas sauvegardés sur le Dashboard. « Active » n’implique pas que la session est protégée ou authentifiée.",
+    "tr": "Oturum ölçümleri sayfa yenilendiğinde korunmaz. Ham klavye ve fare örnekleri kontrol panelinde saklanmaz. “Etkin” olması oturumun korunduğu veya kimliğinin doğrulandığı anlamına gelmez."
+  },
+  "Project created.": {
+    "en": "Project created.",
+    "fr": "Projet créé.",
+    "tr": "Proje oluşturuldu."
+  },
+  "Projet créé.": {
+    "en": "Project created.",
+    "fr": "Projet créé.",
+    "tr": "Proje oluşturuldu."
+  },
+  "Vote recorded.": {
+    "en": "Vote recorded.",
+    "fr": "Vote enregistré.",
+    "tr": "Oy kaydedildi."
+  },
+  "Vote enregistré.": {
+    "en": "Vote recorded.",
+    "fr": "Vote enregistré.",
+    "tr": "Oy kaydedildi."
+  },
+  "PROJECTS / VOTING": {
+    "en": "PROJECTS / VOTING",
+    "fr": "PROJETS / VOTES",
+    "tr": "PROJELER / OYLAMA"
+  },
+  "PROJETS / VOTES": {
+    "en": "PROJECTS / VOTING",
+    "fr": "PROJETS / VOTES",
+    "tr": "PROJELER / OYLAMA"
+  },
+  "Real projects and votes verified by FastAPI. One vote per user per project.": {
+    "en": "Real projects and votes verified by FastAPI. One vote per user per project.",
+    "fr": "Projets et votes réels, vérifiés par FastAPI. Un seul vote par utilisateur et par projet.",
+    "tr": "FastAPI tarafından doğrulanan gerçek projeler ve oylar. Her kullanıcı her proje için bir oy kullanabilir."
+  },
+  "Projets et votes réels, vérifiés par FastAPI. Un seul vote par utilisateur et par projet.": {
+    "en": "Real projects and votes verified by FastAPI. One vote per user per project.",
+    "fr": "Projets et votes réels, vérifiés par FastAPI. Un seul vote par utilisateur et par projet.",
+    "tr": "FastAPI tarafından doğrulanan gerçek projeler ve oylar. Her kullanıcı her proje için bir oy kullanabilir."
+  },
+  "Create project": {
+    "en": "Create project",
+    "fr": "Créer un projet",
+    "tr": "Proje oluştur"
+  },
+  "Créer un projet": {
+    "en": "Create project",
+    "fr": "Créer un projet",
+    "tr": "Proje oluştur"
+  },
+  "Project name": {
+    "en": "Project name",
+    "fr": "Nom du projet",
+    "tr": "Proje adı"
+  },
+  "Nom du projet": {
+    "en": "Project name",
+    "fr": "Nom du projet",
+    "tr": "Proje adı"
+  },
+  "Description (optional)": {
+    "en": "Description (optional)",
+    "fr": "Description (facultatif)",
+    "tr": "Açıklama (isteğe bağlı)"
+  },
+  "Description (facultatif)": {
+    "en": "Description (optional)",
+    "fr": "Description (facultatif)",
+    "tr": "Açıklama (isteğe bağlı)"
+  },
+  "Description": {
+    "en": "Description",
+    "fr": "Description",
+    "tr": "Açıklama"
+  },
+  "Sending…": {
+    "en": "Sending…",
+    "fr": "Envoi…",
+    "tr": "Gönderiliyor…"
+  },
+  "Envoi…": {
+    "en": "Sending…",
+    "fr": "Envoi…",
+    "tr": "Gönderiliyor…"
+  },
+  "Create": {
+    "en": "Create",
+    "fr": "Créer",
+    "tr": "Oluştur"
+  },
+  "Créer": {
+    "en": "Create",
+    "fr": "Créer",
+    "tr": "Oluştur"
+  },
+  "Registered projects": {
+    "en": "Registered projects",
+    "fr": "Projets enregistrés",
+    "tr": "Kayıtlı projeler"
+  },
+  "Projets enregistrés": {
+    "en": "Registered projects",
+    "fr": "Projets enregistrés",
+    "tr": "Kayıtlı projeler"
+  },
+  "Project": {
+    "en": "Project",
+    "fr": "Projet",
+    "tr": "Proje"
+  },
+  "Projet": {
+    "en": "Project",
+    "fr": "Projet",
+    "tr": "Proje"
+  },
+  "Vote sent": {
+    "en": "Vote sent",
+    "fr": "Vote envoyé",
+    "tr": "Oy gönderildi"
+  },
+  "Vote envoyé": {
+    "en": "Vote sent",
+    "fr": "Vote envoyé",
+    "tr": "Oy gönderildi"
+  },
+  "Vote": {
+    "en": "Vote",
+    "fr": "Voter",
+    "tr": "Oy ver"
+  },
+  "Voter": {
+    "en": "Vote",
+    "fr": "Voter",
+    "tr": "Oy ver"
+  },
+  "API documentation": {
+    "en": "API documentation",
+    "fr": "Documentation API",
+    "tr": "API belgeleri"
+  },
+  "Documentation API": {
+    "en": "API documentation",
+    "fr": "Documentation API",
+    "tr": "API belgeleri"
+  },
+  "Keyboard and mouse, one shared session and a synchronized timeline.": {
+    "en": "Keyboard and mouse, one shared session and a synchronized timeline.",
+    "fr": "Clavier et souris, une session commune et une timeline synchronisée.",
+    "tr": "Klavye ve fare, ortak oturum ve eşzamanlı zaman çizelgesi."
+  },
+  "Clavier et souris, une session commune et une timeline synchronisée.": {
+    "en": "Keyboard and mouse, one shared session and a synchronized timeline.",
+    "fr": "Clavier et souris, une session commune et une timeline synchronisée.",
+    "tr": "Klavye ve fare, ortak oturum ve eşzamanlı zaman çizelgesi."
+  },
+  "Interactive liveness verification via FastAPI, with the latest keyboard/mouse summary if available. To collect interactions, open": {
+    "en": "Interactive liveness verification via FastAPI, with the latest keyboard/mouse summary if available. To collect interactions, open",
+    "fr": "Vérification interactive de vivacité par FastAPI, avec résumé de la dernière session clavier/souris si disponible. Pour collecter des interactions, ouvrez",
+    "tr": "FastAPI ile etkileşimli canlılık doğrulaması ve varsa son klavye/fare oturumu özeti. Etkileşim toplamak için açın:"
+  },
+  "Vérification interactive de vivacité par FastAPI, avec résumé de la dernière session clavier/souris si disponible. Pour collecter des interactions, ouvrez": {
+    "en": "Interactive liveness verification via FastAPI, with the latest keyboard/mouse summary if available. To collect interactions, open",
+    "fr": "Vérification interactive de vivacité par FastAPI, avec résumé de la dernière session clavier/souris si disponible. Pour collecter des interactions, ouvrez",
+    "tr": "FastAPI ile etkileşimli canlılık doğrulaması ve varsa son klavye/fare oturumu özeti. Etkileşim toplamak için açın:"
+  },
+  "Integration status": {
+    "en": "Integration status",
+    "fr": "État de l’intégration",
+    "tr": "Entegrasyon durumu"
+  },
+  "État de l’intégration": {
+    "en": "Integration status",
+    "fr": "État de l’intégration",
+    "tr": "Entegrasyon durumu"
+  },
+  "Frontend structure initialized": {
+    "en": "Frontend structure initialized",
+    "fr": "Structure frontend initialisée",
+    "tr": "Arayüz yapısı başlatıldı"
+  },
+  "Structure frontend initialisée": {
+    "en": "Frontend structure initialized",
+    "fr": "Structure frontend initialisée",
+    "tr": "Arayüz yapısı başlatıldı"
+  },
+  "Unable to connect to the security server.": {
+    "en": "Unable to connect to the security server.",
+    "fr": "Connexion au serveur de sécurité impossible.",
+    "tr": "Güvenlik sunucusuna bağlanılamıyor."
+  },
+  "Connexion au serveur de sécurité impossible.": {
+    "en": "Unable to connect to the security server.",
+    "fr": "Connexion au serveur de sécurité impossible.",
+    "tr": "Güvenlik sunucusuna bağlanılamıyor."
+  },
+  "Invalid data.": {
+    "en": "Invalid data.",
+    "fr": "Données invalides.",
+    "tr": "Geçersiz veriler."
+  },
+  "Données invalides.": {
+    "en": "Invalid data.",
+    "fr": "Données invalides.",
+    "tr": "Geçersiz veriler."
+  },
+  "Validation error.": {
+    "en": "Validation error.",
+    "fr": "Erreur de validation.",
+    "tr": "Doğrulama hatası."
+  },
+  "Erreur de validation.": {
+    "en": "Validation error.",
+    "fr": "Erreur de validation.",
+    "tr": "Doğrulama hatası."
+  },
+  "Server error.": {
+    "en": "Server error.",
+    "fr": "Erreur du serveur.",
+    "tr": "Sunucu hatası."
+  },
+  "Erreur du serveur.": {
+    "en": "Server error.",
+    "fr": "Erreur du serveur.",
+    "tr": "Sunucu hatası."
+  },
+  "Incorrect username or password. If you do not have an account, create one first.": {
+    "en": "Incorrect username or password. If you do not have an account, create one first.",
+    "fr": "Nom d’utilisateur ou mot de passe incorrect. Si vous n’avez pas de compte, créez-en un.",
+    "tr": "Kullanıcı adı veya şifre yanlış. Hesabınız yoksa önce bir hesap oluşturun."
+  },
+  "Nom d’utilisateur ou mot de passe incorrect. Si vous n’avez pas de compte, créez-en un.": {
+    "en": "Incorrect username or password. If you do not have an account, create one first.",
+    "fr": "Nom d’utilisateur ou mot de passe incorrect. Si vous n’avez pas de compte, créez-en un.",
+    "tr": "Kullanıcı adı veya şifre yanlış. Hesabınız yoksa önce bir hesap oluşturun."
+  },
+  "Authentication required.": {
+    "en": "Authentication required.",
+    "fr": "Authentification requise.",
+    "tr": "Kimlik doğrulama gerekli."
+  },
+  "Authentification requise.": {
+    "en": "Authentication required.",
+    "fr": "Authentification requise.",
+    "tr": "Kimlik doğrulama gerekli."
+  },
+  "Access denied.": {
+    "en": "Access denied.",
+    "fr": "Accès refusé.",
+    "tr": "Erişim reddedildi."
+  },
+  "Accès refusé.": {
+    "en": "Access denied.",
+    "fr": "Accès refusé.",
+    "tr": "Erişim reddedildi."
+  },
+  "Endpoint not found.": {
+    "en": "Endpoint not found.",
+    "fr": "Endpoint introuvable.",
+    "tr": "Uç nokta bulunamadı."
+  },
+  "Endpoint introuvable.": {
+    "en": "Endpoint not found.",
+    "fr": "Endpoint introuvable.",
+    "tr": "Uç nokta bulunamadı."
+  },
+  "Prepare camera": {
+    "en": "Prepare camera",
+    "fr": "Préparer la caméra",
+    "tr": "Kamerayı hazırla"
+  },
+  "Préparer la caméra": {
+    "en": "Prepare camera",
+    "fr": "Préparer la caméra",
+    "tr": "Kamerayı hazırla"
+  },
+  "Liveness detection": {
+    "en": "Liveness detection",
+    "fr": "Détection de vivacité",
+    "tr": "Canlılık tespiti"
+  },
+  "Détection de vivacité": {
+    "en": "Liveness detection",
+    "fr": "Détection de vivacité",
+    "tr": "Canlılık tespiti"
+  },
+  "Analyze behavior": {
+    "en": "Analyze behavior",
+    "fr": "Analyser le comportement",
+    "tr": "Davranışı analiz et"
+  },
+  "Analyser le comportement": {
+    "en": "Analyze behavior",
+    "fr": "Analyser le comportement",
+    "tr": "Davranışı analiz et"
+  },
+  "Verify identity": {
+    "en": "Verify identity",
+    "fr": "Vérifier l’identité",
+    "tr": "Kimliği doğrula"
+  },
+  "Vérifier l’identité": {
+    "en": "Verify Identity",
+    "fr": "Vérifier l’identité",
+    "tr": "Kimliği doğrula"
+  },
+  "Security decision": {
+    "en": "Security decision",
+    "fr": "Décision de sécurité",
+    "tr": "Güvenlik kararı"
+  },
+  "Décision de sécurité": {
+    "en": "Security decision",
+    "fr": "Décision de sécurité",
+    "tr": "Güvenlik kararı"
+  },
+  "Allow camera access to start verification.": {
+    "en": "Allow camera access to start verification.",
+    "fr": "Autorisez la caméra pour lancer une vérification.",
+    "tr": "Doğrulamayı başlatmak için kameraya izin verin."
+  },
+  "Autorisez la caméra pour lancer une vérification.": {
+    "en": "Allow camera access to start verification.",
+    "fr": "Autorisez la caméra pour lancer une vérification.",
+    "tr": "Doğrulamayı başlatmak için kameraya izin verin."
+  },
+  "Camera unavailable. Use localhost or HTTPS and a compatible browser.": {
+    "en": "Camera unavailable. Use localhost or HTTPS and a compatible browser.",
+    "fr": "Caméra indisponible. Utilisez localhost ou HTTPS et un navigateur compatible.",
+    "tr": "Kamera kullanılamıyor. Localhost veya HTTPS ve uyumlu bir tarayıcı kullanın."
+  },
+  "Caméra indisponible. Utilisez localhost ou HTTPS et un navigateur compatible.": {
+    "en": "Camera unavailable. Use localhost or HTTPS and a compatible browser.",
+    "fr": "Caméra indisponible. Utilisez localhost ou HTTPS et un navigateur compatible.",
+    "tr": "Kamera kullanılamıyor. Localhost veya HTTPS ve uyumlu bir tarayıcı kullanın."
+  },
+  "Camera ready. Press “Verify identity” to send an image to the backend.": {
+    "en": "Camera ready. Press “Verify identity” to send an image to the backend.",
+    "fr": "Caméra prête. Appuyez sur « Verify identity » pour envoyer une image au backend.",
+    "tr": "Kamera hazır. Sunucuya görüntü göndermek için “Kimliği doğrula” düğmesine basın."
+  },
+  "Caméra prête. Appuyez sur « Verify identity » pour envoyer une image au backend.": {
+    "en": "Camera ready. Press “Verify identity” to send an image to the backend.",
+    "fr": "Caméra prête. Appuyez sur « Verify identity » pour envoyer une image au backend.",
+    "tr": "Kamera hazır. Sunucuya görüntü göndermek için “Kimliği doğrula” düğmesine basın."
+  },
+  "permission denied": {
+    "en": "permission denied",
+    "fr": "autorisation refusée",
+    "tr": "izin reddedildi"
+  },
+  "autorisation refusée": {
+    "en": "permission denied",
+    "fr": "autorisation refusée",
+    "tr": "izin reddedildi"
+  },
+  "Capturing an image for liveness verification…": {
+    "en": "Capturing an image for liveness verification…",
+    "fr": "Capture d’une image pour la vérification de vivacité…",
+    "tr": "Canlılık doğrulaması için görüntü alınıyor…"
+  },
+  "Capture d’une image pour la vérification de vivacité…": {
+    "en": "Capturing an image for liveness verification…",
+    "fr": "Capture d’une image pour la vérification de vivacité…",
+    "tr": "Canlılık doğrulaması için görüntü alınıyor…"
+  },
+  "Preparing the behavioral summary; no typed content is sent.": {
+    "en": "Preparing the behavioral summary; no typed content is sent.",
+    "fr": "Préparation du résumé comportemental ; aucun contenu tapé n’est envoyé.",
+    "tr": "Davranış özeti hazırlanıyor; yazılan içerik gönderilmez."
+  },
+  "Préparation du résumé comportemental ; aucun contenu tapé n’est envoyé.": {
+    "en": "Preparing the behavioral summary; no typed content is sent.",
+    "fr": "Préparation du résumé comportemental ; aucun contenu tapé n’est envoyé.",
+    "tr": "Davranış özeti hazırlanıyor; yazılan içerik gönderilmez."
+  },
+  "Verifying with FastAPI…": {
+    "en": "Verifying with FastAPI…",
+    "fr": "Vérification auprès de FastAPI…",
+    "tr": "FastAPI ile doğrulanıyor…"
+  },
+  "Vérification auprès de FastAPI…": {
+    "en": "Verifying with FastAPI…",
+    "fr": "Vérification auprès de FastAPI…",
+    "tr": "FastAPI ile doğrulanıyor…"
+  },
+  "FastAPI response received, but decision unrecognized. Check the response format in Swagger.": {
+    "en": "FastAPI response received, but decision unrecognized. Check the response format in Swagger.",
+    "fr": "Réponse FastAPI reçue, mais décision non reconnue. Vérifiez le format de réponse dans Swagger.",
+    "tr": "FastAPI yanıtı alındı ancak karar tanınmadı. Swagger’da yanıt biçimini kontrol edin."
+  },
+  "Réponse FastAPI reçue, mais décision non reconnue. Vérifiez le format de réponse dans Swagger.": {
+    "en": "FastAPI response received, but decision unrecognized. Check the response format in Swagger.",
+    "fr": "Réponse FastAPI reçue, mais décision non reconnue. Vérifiez le format de réponse dans Swagger.",
+    "tr": "FastAPI yanıtı alındı ancak karar tanınmadı. Swagger’da yanıt biçimini kontrol edin."
+  },
+  "Decision returned by the FastAPI backend.": {
+    "en": "Decision returned by the FastAPI backend.",
+    "fr": "Décision retournée par le backend FastAPI.",
+    "tr": "FastAPI sunucusunun döndürdüğü karar."
+  },
+  "Décision retournée par le backend FastAPI.": {
+    "en": "Decision returned by the FastAPI backend.",
+    "fr": "Décision retournée par le backend FastAPI.",
+    "tr": "FastAPI sunucusunun döndürdüğü karar."
+  },
+  "Verified": {
+    "en": "Verified",
+    "fr": "Vérifié",
+    "tr": "Doğrulandı"
+  },
+  "Vérifié": {
+    "en": "Verified",
+    "fr": "Vérifié",
+    "tr": "Doğrulandı"
+  },
+  "Warning": {
+    "en": "Warning",
+    "fr": "Avertissement",
+    "tr": "Uyarı"
+  },
+  "Avertissement": {
+    "en": "Warning",
+    "fr": "Avertissement",
+    "tr": "Uyarı"
+  },
+  "Blocked": {
+    "en": "Blocked",
+    "fr": "Bloqué",
+    "tr": "Engellendi"
+  },
+  "Bloqué": {
+    "en": "Blocked",
+    "fr": "Bloqué",
+    "tr": "Engellendi"
+  },
+  "Unknown": {
+    "en": "Unknown",
+    "fr": "Inconnu",
+    "tr": "Bilinmiyor"
+  },
+  "Inconnu": {
+    "en": "Unknown",
+    "fr": "Inconnu",
+    "tr": "Bilinmiyor"
+  },
+  "FastAPI returned 422: the submitted JSON does not match the Pydantic schema. Open /docs to adjust buildPayload().": {
+    "en": "FastAPI returned 422: the submitted JSON does not match the Pydantic schema. Open /docs to adjust buildPayload().",
+    "fr": "FastAPI a répondu 422 : le JSON envoyé ne correspond pas au schéma Pydantic. Ouvrez /docs pour ajuster buildPayload().",
+    "tr": "FastAPI 422 döndürdü: gönderilen JSON, Pydantic şemasıyla eşleşmiyor. buildPayload() için /docs sayfasını açın."
+  },
+  "FastAPI a répondu 422 : le JSON envoyé ne correspond pas au schéma Pydantic. Ouvrez /docs pour ajuster buildPayload().": {
+    "en": "FastAPI returned 422: the submitted JSON does not match the Pydantic schema. Open /docs to adjust buildPayload().",
+    "fr": "FastAPI a répondu 422 : le JSON envoyé ne correspond pas au schéma Pydantic. Ouvrez /docs pour ajuster buildPayload().",
+    "tr": "FastAPI 422 döndürdü: gönderilen JSON, Pydantic şemasıyla eşleşmiyor. buildPayload() için /docs sayfasını açın."
+  },
+  "NOT VERIFIED": {
+    "en": "NOT VERIFIED",
+    "fr": "NON VÉRIFIÉ",
+    "tr": "DOĞRULANMADI"
+  },
+  "NON VÉRIFIÉ": {
+    "en": "NOT VERIFIED",
+    "fr": "NON VÉRIFIÉ",
+    "tr": "DOĞRULANMADI"
+  },
+  "Live Camera Verification": {
+    "en": "Live Camera Verification",
+    "fr": "Vérification par caméra en direct",
+    "tr": "Canlı kamera doğrulaması"
+  },
+  "Vérification par caméra en direct": {
+    "en": "Live Camera Verification",
+    "fr": "Vérification par caméra en direct",
+    "tr": "Canlı kamera doğrulaması"
+  },
+  "Explicit permission": {
+    "en": "Explicit permission",
+    "fr": "Autorisation explicite",
+    "tr": "Açık izin"
+  },
+  "Autorisation explicite": {
+    "en": "Explicit permission",
+    "fr": "Autorisation explicite",
+    "tr": "Açık izin"
+  },
+  "Camera preview": {
+    "en": "Camera preview",
+    "fr": "Aperçu de la caméra",
+    "tr": "Kamera önizlemesi"
+  },
+  "Aperçu de la caméra": {
+    "en": "Camera preview",
+    "fr": "Aperçu de la caméra",
+    "tr": "Kamera önizlemesi"
+  },
+  "Camera off": {
+    "en": "Camera off",
+    "fr": "Caméra éteinte",
+    "tr": "Kamera kapalı"
+  },
+  "Caméra éteinte": {
+    "en": "Camera off",
+    "fr": "Caméra éteinte",
+    "tr": "Kamera kapalı"
+  },
+  "Verification in progress…": {
+    "en": "Verification in progress…",
+    "fr": "Vérification en cours…",
+    "tr": "Doğrulama sürüyor…"
+  },
+  "Vérification en cours…": {
+    "en": "Verifying…",
+    "fr": "Vérification en cours…",
+    "tr": "Doğrulanıyor…"
+  },
+  "Restart camera": {
+    "en": "Restart camera",
+    "fr": "Redémarrer la caméra",
+    "tr": "Kamerayı yeniden başlat"
+  },
+  "Redémarrer la caméra": {
+    "en": "Restart camera",
+    "fr": "Redémarrer la caméra",
+    "tr": "Kamerayı yeniden başlat"
+  },
+  "Stop camera": {
+    "en": "Stop camera",
+    "fr": "Arrêter la caméra",
+    "tr": "Kamerayı durdur"
+  },
+  "Arrêter la caméra": {
+    "en": "Stop camera",
+    "fr": "Arrêter la caméra",
+    "tr": "Kamerayı durdur"
+  },
+  "The image is sent only after you click Verify identity. No capture is kept in the browser after this request. Liveness analysis and decisions must be performed by the backend.": {
+    "en": "The image is sent only after you click Verify identity. No capture is kept in the browser after this request. Liveness analysis and decisions must be performed by the backend.",
+    "fr": "L’image est envoyée uniquement après votre clic sur Verify identity. Aucune capture n’est conservée dans le navigateur après cette requête. L’analyse de vivacité et la décision doivent être effectuées côté backend.",
+    "tr": "Görüntü yalnızca Kimliği doğrula düğmesine bastığınızda gönderilir. İstekten sonra tarayıcıda görüntü saklanmaz. Canlılık analizi ve kararlar sunucuda gerçekleştirilmelidir."
+  },
+  "L’image est envoyée uniquement après votre clic sur Verify identity. Aucune capture n’est conservée dans le navigateur après cette requête. L’analyse de vivacité et la décision doivent être effectuées côté backend.": {
+    "en": "The image is sent only after you click Verify identity. No capture is kept in the browser after this request. Liveness analysis and decisions must be performed by the backend.",
+    "fr": "L’image est envoyée uniquement après votre clic sur Verify identity. Aucune capture n’est conservée dans le navigateur après cette requête. L’analyse de vivacité et la décision doivent être effectuées côté backend.",
+    "tr": "Görüntü yalnızca Kimliği doğrula düğmesine bastığınızda gönderilir. İstekten sonra tarayıcıda görüntü saklanmaz. Canlılık analizi ve kararlar sunucuda gerçekleştirilmelidir."
+  },
+  "Verification Pipeline": {
+    "en": "Verification Pipeline",
+    "fr": "Étapes de vérification",
+    "tr": "Doğrulama aşamaları"
+  },
+  "Étapes de vérification": {
+    "en": "Verification Pipeline",
+    "fr": "Étapes de vérification",
+    "tr": "Doğrulama aşamaları"
+  },
+  "These steps are interface states. A successful HTTP request does not prove identity: only an explicit backend decision is shown as verified.": {
+    "en": "These steps are interface states. A successful HTTP request does not prove identity: only an explicit backend decision is shown as verified.",
+    "fr": "Les étapes sont des états d’interface. Une requête HTTP réussie ne prouve pas l'identité : seule une décision explicite du backend est affichée comme vérifiée.",
+    "tr": "Bu aşamalar arayüz durumlarıdır. Başarılı HTTP isteği kimliği kanıtlamaz: yalnızca açık bir sunucu kararı doğrulanmış olarak gösterilir."
+  },
+  "Les étapes sont des états d’interface. Une requête HTTP réussie ne prouve pas l'identité : seule une décision explicite du backend est affichée comme vérifiée.": {
+    "en": "These steps are interface states. A successful HTTP request does not prove identity: only an explicit backend decision is shown as verified.",
+    "fr": "Les étapes sont des états d’interface. Une requête HTTP réussie ne prouve pas l'identité : seule une décision explicite du backend est affichée comme vérifiée.",
+    "tr": "Bu aşamalar arayüz durumlarıdır. Başarılı HTTP isteği kimliği kanıtlamaz: yalnızca açık bir sunucu kararı doğrulanmış olarak gösterilir."
+  },
+  "Identity Verification Result": {
+    "en": "Identity Verification Result",
+    "fr": "Résultat de vérification d’identité",
+    "tr": "Kimlik doğrulama sonucu"
+  },
+  "Résultat de vérification d’identité": {
+    "en": "Identity Verification Result",
+    "fr": "Résultat de vérification d’identité",
+    "tr": "Kimlik doğrulama sonucu"
+  },
+  "No result received": {
+    "en": "No result received",
+    "fr": "Aucun résultat reçu",
+    "tr": "Sonuç alınmadı"
+  },
+  "Aucun résultat reçu": {
+    "en": "No result received",
+    "fr": "Aucun résultat reçu",
+    "tr": "Sonuç alınmadı"
+  },
+  "Identity Confidence": {
+    "en": "Identity Confidence",
+    "fr": "Confiance d’identité",
+    "tr": "Kimlik güveni"
+  },
+  "Confiance d’identité": {
+    "en": "Identity Confidence",
+    "fr": "Confiance d’identité",
+    "tr": "Kimlik güveni"
+  },
+  "Liveness Confidence": {
+    "en": "Liveness Confidence",
+    "fr": "Confiance de vivacité",
+    "tr": "Canlılık güveni"
+  },
+  "Confiance de vivacité": {
+    "en": "Liveness Confidence",
+    "fr": "Confiance de vivacité",
+    "tr": "Canlılık güveni"
+  },
+  "Behavior Confidence": {
+    "en": "Behavior Confidence",
+    "fr": "Confiance comportementale",
+    "tr": "Davranış güveni"
+  },
+  "Scores not returned by FastAPI remain unavailable. “WARNING” means SUSPICIOUS and “BLOCKED” means FAILED.": {
+    "en": "Scores not returned by FastAPI remain unavailable. “WARNING” means SUSPICIOUS and “BLOCKED” means FAILED.",
+    "fr": "Les scores non renvoyés par FastAPI restent indisponibles. « WARNING » représente une décision SUSPICIOUS, « BLOCKED » une décision FAILED.",
+    "tr": "FastAPI’nin döndürmediği puanlar kullanılamaz. “WARNING”, SUSPICIOUS; “BLOCKED”, FAILED kararını temsil eder."
+  },
+  "Les scores non renvoyés par FastAPI restent indisponibles. « WARNING » représente une décision SUSPICIOUS, « BLOCKED » une décision FAILED.": {
+    "en": "Scores not returned by FastAPI remain unavailable. “WARNING” means SUSPICIOUS and “BLOCKED” means FAILED.",
+    "fr": "Les scores non renvoyés par FastAPI restent indisponibles. « WARNING » représente une décision SUSPICIOUS, « BLOCKED » une décision FAILED.",
+    "tr": "FastAPI’nin döndürmediği puanlar kullanılamaz. “WARNING”, SUSPICIOUS; “BLOCKED”, FAILED kararını temsil eder."
+  },
+  "Start Collection": {
+    "en": "Start Collection",
+    "fr": "Démarrer la collecte",
+    "tr": "Veri toplamayı başlat"
+  },
+  "Démarrer la collecte": {
+    "en": "Start Collection",
+    "fr": "Démarrer la collecte",
+    "tr": "Veri toplamayı başlat"
+  },
+  "Stop Collection": {
+    "en": "Stop Collection",
+    "fr": "Arrêter la collecte",
+    "tr": "Veri toplamayı durdur"
+  },
+  "Arrêter la collecte": {
+    "en": "Stop Collection",
+    "fr": "Arrêter la collecte",
+    "tr": "Veri toplamayı durdur"
+  },
+  "Send Data": {
+    "en": "Send Data",
+    "fr": "Envoyer les données",
+    "tr": "Verileri gönder"
+  },
+  "Envoyer les données": {
+    "en": "Send Data",
+    "fr": "Envoyer les données",
+    "tr": "Verileri gönder"
+  },
+  "No data collected.": {
+    "en": "No data collected.",
+    "fr": "Aucune donnée collectée.",
+    "tr": "Veri toplanmadı."
+  },
+  "Aucune donnée collectée.": {
+    "en": "No data collected.",
+    "fr": "Aucune donnée collectée.",
+    "tr": "Veri toplanmadı."
+  },
+  "Collection active only in the two test areas.": {
+    "en": "Collection active only in the two test areas.",
+    "fr": "Collecte active uniquement dans les deux zones de test.",
+    "tr": "Veri toplama yalnızca iki test alanında etkin."
+  },
+  "Collecte active uniquement dans les deux zones de test.": {
+    "en": "Collection active only in the two test areas.",
+    "fr": "Collecte active uniquement dans les deux zones de test.",
+    "tr": "Veri toplama yalnızca iki test alanında etkin."
+  },
+  "Session stopped. Review events before sending voluntarily.": {
+    "en": "Session stopped. Review events before sending voluntarily.",
+    "fr": "Session arrêtée. Vérifiez les événements avant l’envoi volontaire.",
+    "tr": "Oturum durduruldu. İsteğe bağlı göndermeden önce olayları inceleyin."
+  },
+  "Session arrêtée. Vérifiez les événements avant l’envoi volontaire.": {
+    "en": "Session stopped. Review events before sending voluntarily.",
+    "fr": "Session arrêtée. Vérifiez les événements avant l’envoi volontaire.",
+    "tr": "Oturum durduruldu. İsteğe bağlı göndermeden önce olayları inceleyin."
+  },
+  "Keyboard limit reached, collection stopped.": {
+    "en": "Keyboard limit reached, collection stopped.",
+    "fr": "Limite clavier atteinte, collecte arrêtée.",
+    "tr": "Klavye sınırına ulaşıldı, veri toplama durduruldu."
+  },
+  "Limite clavier atteinte, collecte arrêtée.": {
+    "en": "Keyboard limit reached, collection stopped.",
+    "fr": "Limite clavier atteinte, collecte arrêtée.",
+    "tr": "Klavye sınırına ulaşıldı, veri toplama durduruldu."
+  },
+  "Mouse limit reached, collection stopped.": {
+    "en": "Mouse limit reached, collection stopped.",
+    "fr": "Limite souris atteinte, collecte arrêtée.",
+    "tr": "Fare sınırına ulaşıldı, veri toplama durduruldu."
+  },
+  "Limite souris atteinte, collecte arrêtée.": {
+    "en": "Mouse limit reached, collection stopped.",
+    "fr": "Limite souris atteinte, collecte arrêtée.",
+    "tr": "Fare sınırına ulaşıldı, veri toplama durduruldu."
+  },
+  "Sending data…": {
+    "en": "Sending data…",
+    "fr": "Envoi en cours…",
+    "tr": "Veriler gönderiliyor…"
+  },
+  "Envoi en cours…": {
+    "en": "Sending data…",
+    "fr": "Envoi en cours…",
+    "tr": "Veriler gönderiliyor…"
+  },
+  "Dual-modal session received by FastAPI.": {
+    "en": "Dual-modal session received by FastAPI.",
+    "fr": "Session duale reçue par FastAPI.",
+    "tr": "Çift modlu oturum FastAPI tarafından alındı."
+  },
+  "Session duale reçue par FastAPI.": {
+    "en": "Dual-modal session received by FastAPI.",
+    "fr": "Session duale reçue par FastAPI.",
+    "tr": "Çift modlu oturum FastAPI tarafından alındı."
+  },
+  "network / CORS": {
+    "en": "network / CORS",
+    "fr": "réseau / CORS",
+    "tr": "ağ / CORS"
+  },
+  "réseau / CORS": {
+    "en": "network / CORS",
+    "fr": "réseau / CORS",
+    "tr": "ağ / CORS"
+  },
+  "HTTP 422: adapt the payload to the Pydantic schema in /docs. Data stays in memory.": {
+    "en": "HTTP 422: adapt the payload to the Pydantic schema in /docs. Data stays in memory.",
+    "fr": "HTTP 422 : adapter le payload au schéma Pydantic de /docs. Les données restent en mémoire.",
+    "tr": "HTTP 422: verileri /docs içindeki Pydantic şemasına uyarlayın. Veriler bellekte kalır."
+  },
+  "HTTP 422 : adapter le payload au schéma Pydantic de /docs. Les données restent en mémoire.": {
+    "en": "HTTP 422: adapt the payload to the Pydantic schema in /docs. Data stays in memory.",
+    "fr": "HTTP 422 : adapter le payload au schéma Pydantic de /docs. Les données restent en mémoire.",
+    "tr": "HTTP 422: verileri /docs içindeki Pydantic şemasına uyarlayın. Veriler bellekte kalır."
+  },
+  "Voluntary collection is limited to test areas, without passwords or global listeners. Typed characters are not sent: only the “character” category and durations are sent. These indicators do not authenticate identity.": {
+    "en": "Voluntary collection is limited to test areas, without passwords or global listeners. Typed characters are not sent: only the “character” category and durations are sent. These indicators do not authenticate identity.",
+    "fr": "Collecte volontaire limitée aux zones de test, sans mots de passe ni écoute globale. Les caractères tapés ne sont pas transmis : seule la catégorie « character » et les durées le sont. Aucune identité n'est authentifiée par ces indicateurs.",
+    "tr": "İsteğe bağlı veri toplama test alanlarıyla sınırlıdır; şifreler veya genel dinleyiciler yoktur. Yazılan karakterler gönderilmez: yalnızca “character” kategorisi ve süreler gönderilir. Bu göstergeler kimlik doğrulamaz."
+  },
+  "Collecte volontaire limitée aux zones de test, sans mots de passe ni écoute globale. Les caractères tapés ne sont pas transmis : seule la catégorie « character » et les durées le sont. Aucune identité n'est authentifiée par ces indicateurs.": {
+    "en": "Voluntary collection is limited to test areas, without passwords or global listeners. Typed characters are not sent: only the “character” category and durations are sent. These indicators do not authenticate identity.",
+    "fr": "Collecte volontaire limitée aux zones de test, sans mots de passe ni écoute globale. Les caractères tapés ne sont pas transmis : seule la catégorie « character » et les durées le sont. Aucune identité n'est authentifiée par ces indicateurs.",
+    "tr": "İsteğe bağlı veri toplama test alanlarıyla sınırlıdır; şifreler veya genel dinleyiciler yoktur. Yazılan karakterler gönderilmez: yalnızca “character” kategorisi ve süreler gönderilir. Bu göstergeler kimlik doğrulamaz."
+  },
+  "Session:": {
+    "en": "Session:",
+    "fr": "Session :",
+    "tr": "Oturum:"
+  },
+  "Session :": {
+    "en": "Session:",
+    "fr": "Session :",
+    "tr": "Oturum:"
+  },
+  "KEYBOARD BEHAVIOR": {
+    "en": "KEYBOARD BEHAVIOR",
+    "fr": "COMPORTEMENT CLAVIER",
+    "tr": "KLAVYE DAVRANIŞI"
+  },
+  "COMPORTEMENT CLAVIER": {
+    "en": "KEYBOARD BEHAVIOR",
+    "fr": "COMPORTEMENT CLAVIER",
+    "tr": "KLAVYE DAVRANIŞI"
+  },
+  "Type the following text": {
+    "en": "Type the following text",
+    "fr": "Recopiez le texte suivant",
+    "tr": "Aşağıdaki metni yazın"
+  },
+  "Recopiez le texte suivant": {
+    "en": "Type the following text",
+    "fr": "Recopiez le texte suivant",
+    "tr": "Aşağıdaki metni yazın"
+  },
+  "Copy the sentence here (no private data)": {
+    "en": "Copy the sentence here (no private data)",
+    "fr": "Recopiez la phrase ici (sans données privées)",
+    "tr": "Cümleyi buraya yazın (özel veri girmeyin)"
+  },
+  "Recopiez la phrase ici (sans données privées)": {
+    "en": "Copy the sentence here (no private data)",
+    "fr": "Recopiez la phrase ici (sans données privées)",
+    "tr": "Cümleyi buraya yazın (özel veri girmeyin)"
+  },
+  "Average Dwell": {
+    "en": "Average Dwell",
+    "fr": "Appui moyen",
+    "tr": "Ortalama basılı tutma"
+  },
+  "Appui moyen": {
+    "en": "Average Dwell",
+    "fr": "Appui moyen",
+    "tr": "Ortalama basılı tutma"
+  },
+  "Average Flight": {
+    "en": "Average Flight",
+    "fr": "Intervalle moyen",
+    "tr": "Ortalama tuş aralığı"
+  },
+  "Intervalle moyen": {
+    "en": "Average Flight",
+    "fr": "Intervalle moyen",
+    "tr": "Ortalama tuş aralığı"
+  },
+  "BEHAVIORAL IDENTITY": {
+    "en": "BEHAVIORAL IDENTITY",
+    "fr": "IDENTITÉ COMPORTEMENTALE",
+    "tr": "DAVRANIŞSAL KİMLİK"
+  },
+  "IDENTITÉ COMPORTEMENTALE": {
+    "en": "BEHAVIORAL IDENTITY",
+    "fr": "IDENTITÉ COMPORTEMENTALE",
+    "tr": "DAVRANIŞSAL KİMLİK"
+  },
+  "Dual-modal session": {
+    "en": "Dual-modal session",
+    "fr": "Session bimodale",
+    "tr": "Çift modlu oturum"
+  },
+  "Session bimodale": {
+    "en": "Dual-modal session",
+    "fr": "Session bimodale",
+    "tr": "Çift modlu oturum"
+  },
+  "Synchronized events": {
+    "en": "Synchronized events",
+    "fr": "Événements synchronisés",
+    "tr": "Eşzamanlı olaylar"
+  },
+  "Événements synchronisés": {
+    "en": "Synchronized events",
+    "fr": "Événements synchronisés",
+    "tr": "Eşzamanlı olaylar"
+  },
+  "Mouse Movement": {
+    "en": "Mouse Movement",
+    "fr": "Mouvement de la souris",
+    "tr": "Fare hareketi"
+  },
+  "Mouvement de la souris": {
+    "en": "Mouse Movement",
+    "fr": "Mouvement de la souris",
+    "tr": "Fare hareketi"
+  },
+  "Interaction Pattern": {
+    "en": "Interaction Pattern",
+    "fr": "Profil d’interaction",
+    "tr": "Etkileşim örüntüsü"
+  },
+  "Profil d’interaction": {
+    "en": "Interaction Pattern",
+    "fr": "Profil d’interaction",
+    "tr": "Etkileşim örüntüsü"
+  },
+  "Descriptive profile, not authentication or risk prediction. Timestamps use the same browser clock.": {
+    "en": "Descriptive profile, not authentication or risk prediction. Timestamps use the same browser clock.",
+    "fr": "Profil descriptif, pas une authentification ni une prédiction de risque. Les timestamps proviennent de la même horloge du navigateur.",
+    "tr": "Açıklayıcı profil; kimlik doğrulama veya risk tahmini değildir. Zaman damgaları aynı tarayıcı saatini kullanır."
+  },
+  "Profil descriptif, pas une authentification ni une prédiction de risque. Les timestamps proviennent de la même horloge du navigateur.": {
+    "en": "Descriptive profile, not authentication or risk prediction. Timestamps use the same browser clock.",
+    "fr": "Profil descriptif, pas une authentification ni une prédiction de risque. Les timestamps proviennent de la même horloge du navigateur.",
+    "tr": "Açıklayıcı profil; kimlik doğrulama veya risk tahmini değildir. Zaman damgaları aynı tarayıcı saatini kullanır."
+  },
+  "MOUSE BEHAVIOR": {
+    "en": "MOUSE BEHAVIOR",
+    "fr": "COMPORTEMENT SOURIS",
+    "tr": "FARE DAVRANIŞI"
+  },
+  "COMPORTEMENT SOURIS": {
+    "en": "MOUSE BEHAVIOR",
+    "fr": "COMPORTEMENT SOURIS",
+    "tr": "FARE DAVRANIŞI"
+  },
+  "Live Mouse Movement · Move the mouse here.": {
+    "en": "Live Mouse Movement · Move the mouse here.",
+    "fr": "Mouvement en direct · Déplacez la souris ici.",
+    "tr": "Canlı fare hareketi · Fareyi burada hareket ettirin."
+  },
+  "Mouvement en direct · Déplacez la souris ici.": {
+    "en": "Live Mouse Movement · Move the mouse here.",
+    "fr": "Mouvement en direct · Déplacez la souris ici.",
+    "tr": "Canlı fare hareketi · Fareyi burada hareket ettirin."
+  },
+  "Movement measurement area": {
+    "en": "Movement measurement area",
+    "fr": "Zone de mesure des mouvements",
+    "tr": "Hareket ölçüm alanı"
+  },
+  "Zone de mesure des mouvements": {
+    "en": "Movement measurement area",
+    "fr": "Zone de mesure des mouvements",
+    "tr": "Hareket ölçüm alanı"
+  },
+  "Mouse Clicks": {
+    "en": "Mouse Clicks",
+    "fr": "Clics de souris",
+    "tr": "Fare tıklamaları"
+  },
+  "Clics de souris": {
+    "en": "Mouse Clicks",
+    "fr": "Clics de souris",
+    "tr": "Fare tıklamaları"
+  },
+  "Movement Interval": {
+    "en": "Movement Interval",
+    "fr": "Intervalle de mouvement",
+    "tr": "Hareket aralığı"
+  },
+  "Intervalle de mouvement": {
+    "en": "Movement Interval",
+    "fr": "Intervalle de mouvement",
+    "tr": "Hareket aralığı"
+  },
+  "Synchronized timeline": {
+    "en": "Synchronized timeline",
+    "fr": "Timeline synchronisée",
+    "tr": "Eşzamanlı zaman çizelgesi"
+  },
+  "Timeline synchronisée": {
+    "en": "Synchronized timeline",
+    "fr": "Timeline synchronisée",
+    "tr": "Eşzamanlı zaman çizelgesi"
+  },
+  "events · showing the last 80": {
+    "en": "events · showing the last 80",
+    "fr": "événements · les 80 derniers affichés",
+    "tr": "olay · son 80 olay gösteriliyor"
+  },
+  "événements · les 80 derniers affichés": {
+    "en": "events · showing the last 80",
+    "fr": "événements · les 80 derniers affichés",
+    "tr": "olay · son 80 olay gösteriliyor"
+  },
+  "Event timeline": {
+    "en": "Event timeline",
+    "fr": "Timeline des événements",
+    "tr": "Olay zaman çizelgesi"
+  },
+  "Timeline des événements": {
+    "en": "Event timeline",
+    "fr": "Timeline des événements",
+    "tr": "Olay zaman çizelgesi"
+  },
+  "Start collection, then interact with both areas.": {
+    "en": "Start collection, then interact with both areas.",
+    "fr": "Lancez la collecte puis interagissez avec les deux zones.",
+    "tr": "Veri toplamayı başlatın, ardından her iki alanla etkileşim kurun."
+  },
+  "Lancez la collecte puis interagissez avec les deux zones.": {
+    "en": "Start collection, then interact with both areas.",
+    "fr": "Lancez la collecte puis interagissez avec les deux zones.",
+    "tr": "Veri toplamayı başlatın, ardından her iki alanla etkileşim kurun."
+  },
+  "Digital security starts with careful, consistent actions.": {
+    "en": "Digital security starts with careful, consistent actions.",
+    "fr": "La sécurité numérique commence par des gestes attentifs et réguliers.",
+    "tr": "Dijital güvenlik dikkatli ve tutarlı hareketlerle başlar."
+  },
+  "La sécurité numérique commence par des gestes attentifs et réguliers.": {
+    "en": "Digital security starts with careful, consistent actions.",
+    "fr": "La sécurité numérique commence par des gestes attentifs et réguliers.",
+    "tr": "Dijital güvenlik dikkatli ve tutarlı hareketlerle başlar."
+  },
+  "Election security depends on every digital interaction.": {
+    "en": "Election security depends on every digital interaction.",
+    "fr": "La sécurité des élections dépend de chaque interaction numérique.",
+    "tr": "Seçim güvenliği her dijital etkileşime bağlıdır."
+  },
+  "La sécurité des élections dépend de chaque interaction numérique.": {
+    "en": "Election security depends on every digital interaction.",
+    "fr": "La sécurité des élections dépend de chaque interaction numérique.",
+    "tr": "Seçim güvenliği her dijital etkileşime bağlıdır."
+  },
+  "Other": {
+    "en": "Other",
+    "fr": "Autre",
+    "tr": "Diğer"
+  },
+  "Autre": {
+    "en": "Other",
+    "fr": "Autre",
+    "tr": "Diğer"
+  },
+  "Data sent to FastAPI.": {
+    "en": "Data sent to FastAPI.",
+    "fr": "Données transmises à FastAPI.",
+    "tr": "Veriler FastAPI’ye gönderildi."
+  },
+  "Données transmises à FastAPI.": {
+    "en": "Data sent to FastAPI.",
+    "fr": "Données transmises à FastAPI.",
+    "tr": "Veriler FastAPI’ye gönderildi."
+  },
+  "FastAPI returned 422: align the submitted format with the Pydantic schema in /docs.": {
+    "en": "FastAPI returned 422: align the submitted format with the Pydantic schema in /docs.",
+    "fr": "FastAPI répond 422 : le format envoyé doit être aligné avec le schéma Pydantic dans /docs.",
+    "tr": "FastAPI 422 döndürdü: gönderilen biçimi /docs içindeki Pydantic şemasıyla eşleştirin."
+  },
+  "FastAPI répond 422 : le format envoyé doit être aligné avec le schéma Pydantic dans /docs.": {
+    "en": "FastAPI returned 422: align the submitted format with the Pydantic schema in /docs.",
+    "fr": "FastAPI répond 422 : le format envoyé doit être aligné avec le schéma Pydantic dans /docs.",
+    "tr": "FastAPI 422 döndürdü: gönderilen biçimi /docs içindeki Pydantic şemasıyla eşleştirin."
+  },
+  "Keys Pressed": {
+    "en": "Keys Pressed",
+    "fr": "Touches appuyées",
+    "tr": "Basılan tuşlar"
+  },
+  "Touches appuyées": {
+    "en": "Keys Pressed",
+    "fr": "Touches appuyées",
+    "tr": "Basılan tuşlar"
+  },
+  "Average Dwell Time": {
+    "en": "Average Dwell Time",
+    "fr": "Durée moyenne d’appui",
+    "tr": "Ortalama basılı tutma süresi"
+  },
+  "Durée moyenne d’appui": {
+    "en": "Average Dwell Time",
+    "fr": "Durée moyenne d’appui",
+    "tr": "Ortalama basılı tutma süresi"
+  },
+  "Average Flight Time": {
+    "en": "Average Flight Time",
+    "fr": "Intervalle moyen entre touches",
+    "tr": "Ortalama tuşlar arası süre"
+  },
+  "Intervalle moyen entre touches": {
+    "en": "Average Flight Time",
+    "fr": "Intervalle moyen entre touches",
+    "tr": "Ortalama tuşlar arası süre"
+  },
+  "Typing Consistency": {
+    "en": "Typing Consistency",
+    "fr": "Régularité de frappe",
+    "tr": "Yazma tutarlılığı"
+  },
+  "Régularité de frappe": {
+    "en": "Typing Consistency",
+    "fr": "Régularité de frappe",
+    "tr": "Yazma tutarlılığı"
+  },
+  "Collection privacy": {
+    "en": "Collection privacy",
+    "fr": "Confidentialité de la collecte",
+    "tr": "Veri toplama gizliliği"
+  },
+  "Confidentialité de la collecte": {
+    "en": "Collection privacy",
+    "fr": "Confidentialité de la collecte",
+    "tr": "Veri toplama gizliliği"
+  },
+  "Typing is limited to this test area. Do not enter passwords or private data. Data stays in memory until you send it voluntarily. Times are measured in milliseconds and no global keyboard listener is active.": {
+    "en": "Typing is limited to this test area. Do not enter passwords or private data. Data stays in memory until you send it voluntarily. Times are measured in milliseconds and no global keyboard listener is active.",
+    "fr": "La saisie est limitée à cette zone de test. Ne tape aucun mot de passe ni donnée privée. Les données restent en mémoire jusqu'à l'envoi volontaire. Les temps sont mesurés en millisecondes et aucune écoute globale du clavier n'est activée.",
+    "tr": "Yazma yalnızca bu test alanıyla sınırlıdır. Şifre veya özel veri girmeyin. Veriler isteğe bağlı gönderime kadar bellekte kalır. Süreler milisaniye cinsinden ölçülür; genel klavye dinleyicisi etkin değildir."
+  },
+  "La saisie est limitée à cette zone de test. Ne tape aucun mot de passe ni donnée privée. Les données restent en mémoire jusqu'à l'envoi volontaire. Les temps sont mesurés en millisecondes et aucune écoute globale du clavier n'est activée.": {
+    "en": "Typing is limited to this test area. Do not enter passwords or private data. Data stays in memory until you send it voluntarily. Times are measured in milliseconds and no global keyboard listener is active.",
+    "fr": "La saisie est limitée à cette zone de test. Ne tape aucun mot de passe ni donnée privée. Les données restent en mémoire jusqu'à l'envoi volontaire. Les temps sont mesurés en millisecondes et aucune écoute globale du clavier n'est activée.",
+    "tr": "Yazma yalnızca bu test alanıyla sınırlıdır. Şifre veya özel veri girmeyin. Veriler isteğe bağlı gönderime kadar bellekte kalır. Süreler milisaniye cinsinden ölçülür; genel klavye dinleyicisi etkin değildir."
+  },
+  "Typing area": {
+    "en": "Typing area",
+    "fr": "Zone de recopie",
+    "tr": "Yazma alanı"
+  },
+  "Zone de recopie": {
+    "en": "Typing area",
+    "fr": "Zone de recopie",
+    "tr": "Yazma alanı"
+  },
+  "Start typing here…": {
+    "en": "Start typing here…",
+    "fr": "Commence à recopier ici…",
+    "tr": "Buraya yazmaya başlayın…"
+  },
+  "Commence à recopier ici…": {
+    "en": "Start typing here…",
+    "fr": "Commence à recopier ici…",
+    "tr": "Buraya yazmaya başlayın…"
+  },
+  "Click Start Collection to type…": {
+    "en": "Click Start Collection to type…",
+    "fr": "Clique sur Start Collection pour saisir…",
+    "tr": "Yazmak için Veri toplamayı başlat düğmesine basın…"
+  },
+  "Clique sur Start Collection pour saisir…": {
+    "en": "Click Start Collection to type…",
+    "fr": "Clique sur Start Collection pour saisir…",
+    "tr": "Yazmak için Veri toplamayı başlat düğmesine basın…"
+  },
+  "Text to copy": {
+    "en": "Text to copy",
+    "fr": "Texte à recopier",
+    "tr": "Yazılacak metin"
+  },
+  "Texte à recopier": {
+    "en": "Text to copy",
+    "fr": "Texte à recopier",
+    "tr": "Yazılacak metin"
+  },
+  "State:": {
+    "en": "State:",
+    "fr": "État :",
+    "tr": "Durum:"
+  },
+  "État :": {
+    "en": "State:",
+    "fr": "État :",
+    "tr": "Durum:"
+  },
+  "Collecting": {
+    "en": "Collecting",
+    "fr": "Collecte en cours",
+    "tr": "Veri toplanıyor"
+  },
+  "Collecte en cours": {
+    "en": "Collecting",
+    "fr": "Collecte en cours",
+    "tr": "Veri toplanıyor"
+  },
+  "Collection stopped": {
+    "en": "Collection stopped",
+    "fr": "Collecte arrêtée",
+    "tr": "Veri toplama durduruldu"
+  },
+  "Collecte arrêtée": {
+    "en": "Collection stopped",
+    "fr": "Collecte arrêtée",
+    "tr": "Veri toplama durduruldu"
+  },
+  "· Visible differences:": {
+    "en": "· Visible differences:",
+    "fr": "· Différences visibles :",
+    "tr": "· Görünen farklar:"
+  },
+  "· Différences visibles :": {
+    "en": "· Visible differences:",
+    "fr": "· Différences visibles :",
+    "tr": "· Görünen farklar:"
+  },
+  "· Backspaces:": {
+    "en": "· Backspaces:",
+    "fr": "· Retours arrière :",
+    "tr": "· Geri silmeler:"
+  },
+  "· Retours arrière :": {
+    "en": "· Backspaces:",
+    "fr": "· Retours arrière :",
+    "tr": "· Geri silmeler:"
+  },
+  "Live Dwell Time": {
+    "en": "Live Dwell Time",
+    "fr": "Durée d’appui en direct",
+    "tr": "Canlı basılı tutma süresi"
+  },
+  "Durée d’appui en direct": {
+    "en": "Live Dwell Time",
+    "fr": "Durée d’appui en direct",
+    "tr": "Canlı basılı tutma süresi"
+  },
+  "Hold duration of the last 36 released keys (ms). Chart uses only your actual typing.": {
+    "en": "Hold duration of the last 36 released keys (ms). Chart uses only your actual typing.",
+    "fr": "Durée d'appui des 36 dernières touches relâchées (ms). Graphe alimenté exclusivement par ta saisie réelle.",
+    "tr": "Son bırakılan 36 tuşun basılı tutulma süresi (ms). Grafik yalnızca gerçek yazmanızı kullanır."
+  },
+  "Durée d'appui des 36 dernières touches relâchées (ms). Graphe alimenté exclusivement par ta saisie réelle.": {
+    "en": "Hold duration of the last 36 released keys (ms). Chart uses only your actual typing.",
+    "fr": "Durée d'appui des 36 dernières touches relâchées (ms). Graphe alimenté exclusivement par ta saisie réelle.",
+    "tr": "Son bırakılan 36 tuşun basılı tutulma süresi (ms). Grafik yalnızca gerçek yazmanızı kullanır."
+  },
+  "Keyboard dwell time chart": {
+    "en": "Keyboard dwell time chart",
+    "fr": "Graphique des durées d'appui clavier",
+    "tr": "Klavye basılı tutma süresi grafiği"
+  },
+  "Graphique des durées d'appui clavier": {
+    "en": "Keyboard dwell time chart",
+    "fr": "Graphique des durées d'appui clavier",
+    "tr": "Klavye basılı tutma süresi grafiği"
+  },
+  "The chart will appear as you type.": {
+    "en": "The chart will appear as you type.",
+    "fr": "Le graphique apparaîtra pendant la saisie.",
+    "tr": "Yazarken grafik görünecektir."
+  },
+  "Le graphique apparaîtra pendant la saisie.": {
+    "en": "The chart will appear as you type.",
+    "fr": "Le graphique apparaîtra pendant la saisie.",
+    "tr": "Yazarken grafik görünecektir."
+  },
+  "BEHAVIORAL SECURITY": {
+    "en": "BEHAVIORAL SECURITY",
+    "fr": "SÉCURITÉ COMPORTEMENTALE",
+    "tr": "DAVRANIŞSAL GÜVENLİK"
+  },
+  "SÉCURITÉ COMPORTEMENTALE": {
+    "en": "BEHAVIORAL SECURITY",
+    "fr": "SÉCURITÉ COMPORTEMENTALE",
+    "tr": "DAVRANIŞSAL GÜVENLİK"
+  },
+  "Events are collected only inside the area below.": {
+    "en": "Events are collected only inside the area below.",
+    "fr": "Les événements ne sont collectés que dans la zone ci-dessous.",
+    "tr": "Olaylar yalnızca aşağıdaki alanda toplanır."
+  },
+  "Les événements ne sont collectés que dans la zone ci-dessous.": {
+    "en": "Events are collected only inside the area below.",
+    "fr": "Les événements ne sont collectés que dans la zone ci-dessous.",
+    "tr": "Olaylar yalnızca aşağıdaki alanda toplanır."
+  },
+  "Collecting. Move and click only inside the area.": {
+    "en": "Collecting. Move and click only inside the area.",
+    "fr": "Collecte en cours. Déplacez la souris et cliquez uniquement dans la zone.",
+    "tr": "Veri toplanıyor. Yalnızca alan içinde hareket edin ve tıklayın."
+  },
+  "Collecte en cours. Déplacez la souris et cliquez uniquement dans la zone.": {
+    "en": "Collecting. Move and click only inside the area.",
+    "fr": "Collecte en cours. Déplacez la souris et cliquez uniquement dans la zone.",
+    "tr": "Veri toplanıyor. Yalnızca alan içinde hareket edin ve tıklayın."
+  },
+  "Collection stopped. You can send packets voluntarily.": {
+    "en": "Collection stopped. You can send packets voluntarily.",
+    "fr": "Collecte arrêtée. Vous pouvez envoyer les paquets volontairement.",
+    "tr": "Veri toplama durduruldu. Paketleri isteğe bağlı gönderebilirsiniz."
+  },
+  "Collecte arrêtée. Vous pouvez envoyer les paquets volontairement.": {
+    "en": "Collection stopped. You can send packets voluntarily.",
+    "fr": "Collecte arrêtée. Vous pouvez envoyer les paquets volontairement.",
+    "tr": "Veri toplama durduruldu. Paketleri isteğe bağlı gönderebilirsiniz."
+  },
+  "No new events to send.": {
+    "en": "No new events to send.",
+    "fr": "Aucun nouvel événement à envoyer.",
+    "tr": "Gönderilecek yeni olay yok."
+  },
+  "Aucun nouvel événement à envoyer.": {
+    "en": "No new events to send.",
+    "fr": "Aucun nouvel événement à envoyer.",
+    "tr": "Gönderilecek yeni olay yok."
+  },
+  "Session cleared locally.": {
+    "en": "Session cleared locally.",
+    "fr": "Session effacée localement.",
+    "tr": "Oturum yerel olarak temizlendi."
+  },
+  "Session effacée localement.": {
+    "en": "Session cleared locally.",
+    "fr": "Session effacée localement.",
+    "tr": "Oturum yerel olarak temizlendi."
+  },
+  "Study of movements, clicks and pointing rhythms within a voluntary area.": {
+    "en": "Study of movements, clicks and pointing rhythms within a voluntary area.",
+    "fr": "Étude des mouvements, clics et rythmes de pointage dans une zone volontaire.",
+    "tr": "Belirlenmiş alandaki hareketlerin, tıklamaların ve işaretleme ritimlerinin incelenmesi."
+  },
+  "Étude des mouvements, clics et rythmes de pointage dans une zone volontaire.": {
+    "en": "Study of movements, clicks and pointing rhythms within a voluntary area.",
+    "fr": "Étude des mouvements, clics et rythmes de pointage dans une zone volontaire.",
+    "tr": "Belirlenmiş alandaki hareketlerin, tıklamaların ve işaretleme ritimlerinin incelenmesi."
+  },
+  "● Collecting": {
+    "en": "● Collecting",
+    "fr": "● Collecte active",
+    "tr": "● Veri toplanıyor"
+  },
+  "● Collecte active": {
+    "en": "● Collecting",
+    "fr": "● Collecte active",
+    "tr": "● Veri toplanıyor"
+  },
+  "■ Stopped": {
+    "en": "■ Stopped",
+    "fr": "■ Arrêtée",
+    "tr": "■ Durduruldu"
+  },
+  "■ Arrêtée": {
+    "en": "■ Stopped",
+    "fr": "■ Arrêtée",
+    "tr": "■ Durduruldu"
+  },
+  "○ Waiting": {
+    "en": "○ Waiting",
+    "fr": "○ En attente",
+    "tr": "○ Bekleniyor"
+  },
+  "○ En attente": {
+    "en": "○ Waiting",
+    "fr": "○ En attente",
+    "tr": "○ Bekleniyor"
+  },
+  "Clear": {
+    "en": "Clear",
+    "fr": "Effacer",
+    "tr": "Temizle"
+  },
+  "Effacer": {
+    "en": "Clear",
+    "fr": "Effacer",
+    "tr": "Temizle"
+  },
+  "Mouse Distance": {
+    "en": "Mouse Distance",
+    "fr": "Distance de la souris",
+    "tr": "Fare mesafesi"
+  },
+  "Distance de la souris": {
+    "en": "Mouse Distance",
+    "fr": "Distance de la souris",
+    "tr": "Fare mesafesi"
+  },
+  "Number of Clicks": {
+    "en": "Number of Clicks",
+    "fr": "Nombre de clics",
+    "tr": "Tıklama sayısı"
+  },
+  "Nombre de clics": {
+    "en": "Number of Clicks",
+    "fr": "Nombre de clics",
+    "tr": "Tıklama sayısı"
+  },
+  "Movement Frequency": {
+    "en": "Movement Frequency",
+    "fr": "Fréquence de mouvement",
+    "tr": "Hareket sıklığı"
+  },
+  "Fréquence de mouvement": {
+    "en": "Movement Frequency",
+    "fr": "Fréquence de mouvement",
+    "tr": "Hareket sıklığı"
+  },
+  "Average Movement Time": {
+    "en": "Average Movement Time",
+    "fr": "Durée moyenne de mouvement",
+    "tr": "Ortalama hareket süresi"
+  },
+  "Durée moyenne de mouvement": {
+    "en": "Average Movement Time",
+    "fr": "Durée moyenne de mouvement",
+    "tr": "Ortalama hareket süresi"
+  },
+  "Live Mouse Movement": {
+    "en": "Live Mouse Movement",
+    "fr": "Mouvement de la souris en direct",
+    "tr": "Canlı fare hareketi"
+  },
+  "Mouvement de la souris en direct": {
+    "en": "Live Mouse Movement",
+    "fr": "Mouvement de la souris en direct",
+    "tr": "Canlı fare hareketi"
+  },
+  "Path of the last 120 points": {
+    "en": "Path of the last 120 points",
+    "fr": "Trajectoire des 120 derniers points",
+    "tr": "Son 120 noktanın yolu"
+  },
+  "Trajectoire des 120 derniers points": {
+    "en": "Path of the last 120 points",
+    "fr": "Trajectoire des 120 derniers points",
+    "tr": "Son 120 noktanın yolu"
+  },
+  "Mouse tracking area": {
+    "en": "Mouse tracking area",
+    "fr": "Zone de suivi de la souris",
+    "tr": "Fare takip alanı"
+  },
+  "Zone de suivi de la souris": {
+    "en": "Mouse tracking area",
+    "fr": "Zone de suivi de la souris",
+    "tr": "Fare takip alanı"
+  },
+  "Click Start Collection to begin": {
+    "en": "Click Start Collection to begin",
+    "fr": "Cliquez sur Start Collection pour commencer",
+    "tr": "Başlamak için Veri toplamayı başlat düğmesine basın"
+  },
+  "Cliquez sur Start Collection pour commencer": {
+    "en": "Click Start Collection to begin",
+    "fr": "Cliquez sur Start Collection pour commencer",
+    "tr": "Başlamak için Veri toplamayı başlat düğmesine basın"
+  },
+  "events in buffer ·": {
+    "en": "events in buffer ·",
+    "fr": "événements dans le buffer ·",
+    "tr": "arabellekteki olaylar ·"
+  },
+  "événements dans le buffer ·": {
+    "en": "events in buffer ·",
+    "fr": "événements dans le buffer ·",
+    "tr": "arabellekteki olaylar ·"
+  },
+  "confirmed by API": {
+    "en": "confirmed by API",
+    "fr": "confirmés par API",
+    "tr": "API tarafından onaylandı"
+  },
+  "confirmés par API": {
+    "en": "confirmed by API",
+    "fr": "confirmés par API",
+    "tr": "API tarafından onaylandı"
+  },
+  "· Packets of": {
+    "en": "· Packets of",
+    "fr": "· Paquets de",
+    "tr": "· Paket boyutu:"
+  },
+  "· Paquets de": {
+    "en": "· Packets of",
+    "fr": "· Paquets de",
+    "tr": "· Paket boyutu:"
+  },
+  "Limited collection and controlled sending": {
+    "en": "Limited collection and controlled sending",
+    "fr": "Collecte limitée et envoi contrôlé",
+    "tr": "Sınırlı veri toplama ve kontrollü gönderim"
+  },
+  "Collecte limitée et envoi contrôlé": {
+    "en": "Limited collection and controlled sending",
+    "fr": "Collecte limitée et envoi contrôlé",
+    "tr": "Sınırlı veri toplama ve kontrollü gönderim"
+  },
+  "No global listener or automatic sending per movement. Positions are relative to the area and kept in memory until voluntary sending; maximum": {
+    "en": "No global listener or automatic sending per movement. Positions are relative to the area and kept in memory until voluntary sending; maximum",
+    "fr": "Aucune écoute globale et aucun envoi automatique par mouvement. Les positions sont relatives à la zone, stockées en mémoire jusqu'à l'envoi volontaire; maximum",
+    "tr": "Genel dinleyici veya hareket başına otomatik gönderim yoktur. Konumlar alana göredir ve isteğe bağlı gönderime kadar bellekte tutulur; en fazla"
+  },
+  "Aucune écoute globale et aucun envoi automatique par mouvement. Les positions sont relatives à la zone, stockées en mémoire jusqu'à l'envoi volontaire; maximum": {
+    "en": "No global listener or automatic sending per movement. Positions are relative to the area and kept in memory until voluntary sending; maximum",
+    "fr": "Aucune écoute globale et aucun envoi automatique par mouvement. Les positions sont relatives à la zone, stockées en mémoire jusqu'à l'envoi volontaire; maximum",
+    "tr": "Genel dinleyici veya hareket başına otomatik gönderim yoktur. Konumlar alana göredir ve isteğe bağlı gönderime kadar bellekte tutulur; en fazla"
+  },
+  "events. No outside clicks are recorded.": {
+    "en": "events. No outside clicks are recorded.",
+    "fr": "événements. Aucun clic à l'extérieur n'est enregistré.",
+    "tr": "olay. Alan dışındaki tıklamalar kaydedilmez."
+  },
+  "événements. Aucun clic à l'extérieur n'est enregistré.": {
+    "en": "events. No outside clicks are recorded.",
+    "fr": "événements. Aucun clic à l'extérieur n'est enregistré.",
+    "tr": "olay. Alan dışındaki tıklamalar kaydedilmez."
+  },
+  "Close message": {
+    "en": "Close message",
+    "fr": "Fermer le message",
+    "tr": "Mesajı kapat"
+  },
+  "Fermer le message": {
+    "en": "Close message",
+    "fr": "Fermer le message",
+    "tr": "Mesajı kapat"
+  },
+  "Your behavior matches your normal profile.": {
+    "en": "Your behavior matches your normal profile.",
+    "fr": "Votre comportement correspond à votre profil habituel.",
+    "tr": "Davranışınız normal profilinizle eşleşiyor."
+  },
+  "Votre comportement correspond à votre profil habituel.": {
+    "en": "Your behavior matches your normal profile.",
+    "fr": "Votre comportement correspond à votre profil habituel.",
+    "tr": "Davranışınız normal profilinizle eşleşiyor."
+  },
+  "Unusual behavior detected.": {
+    "en": "Unusual behavior detected.",
+    "fr": "Comportement inhabituel détecté.",
+    "tr": "Olağandışı davranış tespit edildi."
+  },
+  "Comportement inhabituel détecté.": {
+    "en": "Unusual behavior detected.",
+    "fr": "Comportement inhabituel détecté.",
+    "tr": "Olağandışı davranış tespit edildi."
+  },
+  "Security verification required.": {
+    "en": "Security verification required.",
+    "fr": "Vérification de sécurité requise.",
+    "tr": "Güvenlik doğrulaması gerekli."
+  },
+  "Vérification de sécurité requise.": {
+    "en": "Security verification required.",
+    "fr": "Vérification de sécurité requise.",
+    "tr": "Güvenlik doğrulaması gerekli."
+  },
+  "The backend has reported a locked session.": {
+    "en": "The backend has reported a locked session.",
+    "fr": "Le backend a signalé une session verrouillée.",
+    "tr": "Sunucu kilitli oturum bildirdi."
+  },
+  "Le backend a signalé une session verrouillée.": {
+    "en": "The backend has reported a locked session.",
+    "fr": "Le backend a signalé une session verrouillée.",
+    "tr": "Sunucu kilitli oturum bildirdi."
+  },
+  "No authoritative session status has been received from FastAPI.": {
+    "en": "No authoritative session status has been received from FastAPI.",
+    "fr": "Aucun état de session faisant autorité reçu de FastAPI.",
+    "tr": "FastAPI’den yetkili oturum durumu alınmadı."
+  },
+  "Aucun état de session faisant autorité reçu de FastAPI.": {
+    "en": "No authoritative session status has been received from FastAPI.",
+    "fr": "Aucun état de session faisant autorité reçu de FastAPI.",
+    "tr": "FastAPI’den yetkili oturum durumu alınmadı."
+  },
+  "Confidence unavailable": {
+    "en": "Confidence unavailable",
+    "fr": "Confiance indisponible",
+    "tr": "Güven puanı kullanılamıyor"
+  },
+  "Confiance indisponible": {
+    "en": "Confidence unavailable",
+    "fr": "Confiance indisponible",
+    "tr": "Güven puanı kullanılamıyor"
+  },
+  "Awaiting API response": {
+    "en": "Awaiting API response",
+    "fr": "En attente de réponse API",
+    "tr": "API yanıtı bekleniyor"
+  },
+  "En attente de réponse API": {
+    "en": "Awaiting API response",
+    "fr": "En attente de réponse API",
+    "tr": "API yanıtı bekleniyor"
+  },
+  "View alert": {
+    "en": "View alert",
+    "fr": "Voir l’alerte",
+    "tr": "Uyarıyı görüntüle"
+  },
+  "Voir l’alerte": {
+    "en": "View alert",
+    "fr": "Voir l’alerte",
+    "tr": "Uyarıyı görüntüle"
+  },
+  "SECURITY ALERT": {
+    "en": "SECURITY ALERT",
+    "fr": "ALERTE DE SÉCURITÉ",
+    "tr": "GÜVENLİK UYARISI"
+  },
+  "ALERTE DE SÉCURITÉ": {
+    "en": "SECURITY ALERT",
+    "fr": "ALERTE DE SÉCURITÉ",
+    "tr": "GÜVENLİK UYARISI"
+  },
+  "Close alert": {
+    "en": "Close alert",
+    "fr": "Fermer l’alerte",
+    "tr": "Uyarıyı kapat"
+  },
+  "Fermer l’alerte": {
+    "en": "Close alert",
+    "fr": "Fermer l’alerte",
+    "tr": "Uyarıyı kapat"
+  },
+  "An unusual behavioral pattern has been detected.": {
+    "en": "An unusual behavioral pattern has been detected.",
+    "fr": "Un profil comportemental inhabituel a été détecté.",
+    "tr": "Olağandışı davranış örüntüsü tespit edildi."
+  },
+  "Un profil comportemental inhabituel a été détecté.": {
+    "en": "An unusual behavioral pattern has been detected.",
+    "fr": "Un profil comportemental inhabituel a été détecté.",
+    "tr": "Olağandışı davranış örüntüsü tespit edildi."
+  },
+  "Backend state:": {
+    "en": "Backend state:",
+    "fr": "État du backend :",
+    "tr": "Sunucu durumu:"
+  },
+  "État du backend :": {
+    "en": "Backend state:",
+    "fr": "État du backend :",
+    "tr": "Sunucu durumu:"
+  },
+  ". An acknowledgement does not change the backend decision or unlock a session.": {
+    "en": ". An acknowledgement does not change the backend decision or unlock a session.",
+    "fr": ". Un acquittement ne modifie pas la décision du backend et ne déverrouille pas une session.",
+    "tr": ". Onaylama sunucu kararını değiştirmez veya oturum kilidini açmaz."
+  },
+  ". Un acquittement ne modifie pas la décision du backend et ne déverrouille pas une session.": {
+    "en": ". An acknowledgement does not change the backend decision or unlock a session.",
+    "fr": ". Un acquittement ne modifie pas la décision du backend et ne déverrouille pas une session.",
+    "tr": ". Onaylama sunucu kararını değiştirmez veya oturum kilidini açmaz."
+  },
+  "Verify Identity": {
+    "en": "Verify Identity",
+    "fr": "Vérifier l’identité",
+    "tr": "Kimliği doğrula"
+  },
+  "Continue Session": {
+    "en": "Continue Session",
+    "fr": "Continuer la session",
+    "tr": "Oturuma devam et"
+  },
+  "Continuer la session": {
+    "en": "Continue Session",
+    "fr": "Continuer la session",
+    "tr": "Oturuma devam et"
+  },
+  "A backend lock endpoint is required": {
+    "en": "A backend lock endpoint is required",
+    "fr": "Un endpoint de verrouillage backend est requis",
+    "tr": "Sunucuda kilitleme uç noktası gerekli"
+  },
+  "Un endpoint de verrouillage backend est requis": {
+    "en": "A backend lock endpoint is required",
+    "fr": "Un endpoint de verrouillage backend est requis",
+    "tr": "Sunucuda kilitleme uç noktası gerekli"
+  },
+  "Lock Session": {
+    "en": "Lock Session",
+    "fr": "Verrouiller la session",
+    "tr": "Oturumu kilitle"
+  },
+  "Verrouiller la session": {
+    "en": "Lock Session",
+    "fr": "Verrouiller la session",
+    "tr": "Oturumu kilitle"
+  },
+  "Lock Session is unavailable until FastAPI exposes an authenticated session-lock endpoint. Continue Session only dismisses this browser alert.": {
+    "en": "Lock Session is unavailable until FastAPI exposes an authenticated session-lock endpoint. Continue Session only dismisses this browser alert.",
+    "fr": "Le verrouillage est indisponible tant que FastAPI ne fournit pas un endpoint authentifié de verrouillage. Continuer la session ferme uniquement cette alerte.",
+    "tr": "FastAPI kimlik doğrulamalı oturum kilitleme uç noktası sunana kadar kilitleme kullanılamaz. Oturuma devam et yalnızca bu tarayıcı uyarısını kapatır."
+  },
+  "Le verrouillage est indisponible tant que FastAPI ne fournit pas un endpoint authentifié de verrouillage. Continuer la session ferme uniquement cette alerte.": {
+    "en": "Lock Session is unavailable until FastAPI exposes an authenticated session-lock endpoint. Continue Session only dismisses this browser alert.",
+    "fr": "Le verrouillage est indisponible tant que FastAPI ne fournit pas un endpoint authentifié de verrouillage. Continuer la session ferme uniquement cette alerte.",
+    "tr": "FastAPI kimlik doğrulamalı oturum kilitleme uç noktası sunana kadar kilitleme kullanılamaz. Oturuma devam et yalnızca bu tarayıcı uyarısını kapatır."
+  },
+  "Enter a valid JSON object before testing.": {
+    "en": "Enter a valid JSON object before testing.",
+    "fr": "Entrez un objet JSON valide avant le test.",
+    "tr": "Testten önce geçerli bir JSON nesnesi girin."
+  },
+  "Entrez un objet JSON valide avant le test.": {
+    "en": "Enter a valid JSON object before testing.",
+    "fr": "Entrez un objet JSON valide avant le test.",
+    "tr": "Testten önce geçerli bir JSON nesnesi girin."
+  },
+  "Explicitly confirm sending: this API can modify the server.": {
+    "en": "Explicitly confirm sending: this API can modify the server.",
+    "fr": "Confirmez explicitement l’envoi : cette API peut modifier le serveur.",
+    "tr": "Gönderimi açıkça onaylayın: bu API sunucuda değişiklik yapabilir."
+  },
+  "Confirmez explicitement l’envoi : cette API peut modifier le serveur.": {
+    "en": "Explicitly confirm sending: this API can modify the server.",
+    "fr": "Confirmez explicitement l’envoi : cette API peut modifier le serveur.",
+    "tr": "Gönderimi açıkça onaylayın: bu API sunucuda değişiklik yapabilir."
+  },
+  "HTTP success — response received (does not guarantee biometric verification).": {
+    "en": "HTTP success — response received (does not guarantee biometric verification).",
+    "fr": "HTTP success — réponse reçue (ne garantit pas une vérification biométrique).",
+    "tr": "HTTP başarılı — yanıt alındı (biyometrik doğrulamayı garanti etmez)."
+  },
+  "HTTP success — réponse reçue (ne garantit pas une vérification biométrique).": {
+    "en": "HTTP success — response received (does not guarantee biometric verification).",
+    "fr": "HTTP success — réponse reçue (ne garantit pas une vérification biométrique).",
+    "tr": "HTTP başarılı — yanıt alındı (biyometrik doğrulamayı garanti etmez)."
+  },
+  "API Integration Tests": {
+    "en": "API Integration Tests",
+    "fr": "Tests d’intégration API",
+    "tr": "API entegrasyon testleri"
+  },
+  "Tests d’intégration API": {
+    "en": "API Integration Tests",
+    "fr": "Tests d’intégration API",
+    "tr": "API entegrasyon testleri"
+  },
+  "Real requests to FastAPI. POST tests require JSON matching Swagger and confirmation.": {
+    "en": "Real requests to FastAPI. POST tests require JSON matching Swagger and confirmation.",
+    "fr": "Requêtes réelles vers FastAPI. Aucun backend fictif. Les tests POST exigent un JSON conforme à Swagger et une confirmation.",
+    "tr": "FastAPI’ye gerçek istekler. POST testleri Swagger ile eşleşen JSON ve onay gerektirir."
+  },
+  "Requêtes réelles vers FastAPI. Aucun backend fictif. Les tests POST exigent un JSON conforme à Swagger et une confirmation.": {
+    "en": "Real requests to FastAPI. POST tests require JSON matching Swagger and confirmation.",
+    "fr": "Requêtes réelles vers FastAPI. Aucun backend fictif. Les tests POST exigent un JSON conforme à Swagger et une confirmation.",
+    "tr": "FastAPI’ye gerçek istekler. POST testleri Swagger ile eşleşen JSON ve onay gerektirir."
+  },
+  "Endpoint": {
+    "en": "Endpoint",
+    "fr": "Endpoint",
+    "tr": "Uç nokta"
+  },
+  "JSON matching the Pydantic schema (/docs)": {
+    "en": "JSON matching the Pydantic schema (/docs)",
+    "fr": "JSON conforme au schéma Pydantic (/docs)",
+    "tr": "Pydantic şemasıyla eşleşen JSON (/docs)"
+  },
+  "JSON conforme au schéma Pydantic (/docs)": {
+    "en": "JSON matching the Pydantic schema (/docs)",
+    "fr": "JSON conforme au schéma Pydantic (/docs)",
+    "tr": "Pydantic şemasıyla eşleşen JSON (/docs)"
+  },
+  "Request JSON body": {
+    "en": "Request JSON body",
+    "fr": "Corps JSON de la requête",
+    "tr": "İstek JSON gövdesi"
+  },
+  "Corps JSON de la requête": {
+    "en": "Request JSON body",
+    "fr": "Corps JSON de la requête",
+    "tr": "İstek JSON gövdesi"
+  },
+  "I authorize this request to my real backend. It may create a project, record a vote or transmit data.": {
+    "en": "I authorize this request to my real backend. It may create a project, record a vote or transmit data.",
+    "fr": "J'autorise cette requête sur mon vrai backend. Elle peut créer un projet, enregistrer un vote ou transmettre des données.",
+    "tr": "Gerçek sunucuma bu isteği onaylıyorum. Proje oluşturabilir, oy kaydedebilir veya veri gönderebilir."
+  },
+  "J'autorise cette requête sur mon vrai backend. Elle peut créer un projet, enregistrer un vote ou transmettre des données.": {
+    "en": "I authorize this request to my real backend. It may create a project, record a vote or transmit data.",
+    "fr": "J'autorise cette requête sur mon vrai backend. Elle peut créer un projet, enregistrer un vote ou transmettre des données.",
+    "tr": "Gerçek sunucuma bu isteği onaylıyorum. Proje oluşturabilir, oy kaydedebilir veya veri gönderebilir."
+  },
+  "Testing…": {
+    "en": "Testing…",
+    "fr": "Test en cours…",
+    "tr": "Test ediliyor…"
+  },
+  "Test en cours…": {
+    "en": "Testing…",
+    "fr": "Test en cours…",
+    "tr": "Test ediliyor…"
+  },
+  "Run Test": {
+    "en": "Run Test",
+    "fr": "Lancer le test",
+    "tr": "Testi çalıştır"
+  },
+  "Lancer le test": {
+    "en": "Run Test",
+    "fr": "Lancer le test",
+    "tr": "Testi çalıştır"
+  },
+  "Open Swagger": {
+    "en": "Open Swagger",
+    "fr": "Ouvrir Swagger",
+    "tr": "Swagger’ı aç"
+  },
+  "Ouvrir Swagger": {
+    "en": "Open Swagger",
+    "fr": "Ouvrir Swagger",
+    "tr": "Swagger’ı aç"
+  },
+  "Manual checklist": {
+    "en": "Manual checklist",
+    "fr": "Checklist manuelle",
+    "tr": "Manuel kontrol listesi"
+  },
+  "Checklist manuelle": {
+    "en": "Manual checklist",
+    "fr": "Checklist manuelle",
+    "tr": "Manuel kontrol listesi"
+  },
+  "Check Dashboard, Projects, Voting, Keyboard Biometrics, Mouse Tracking, Behavioral Security, Identity Verification, Audit Logs and Settings in Chrome and Edge at 375px, 768px and 1440px. Check console, camera permissions and CORS errors.": {
+    "en": "Check Dashboard, Projects, Voting, Keyboard Biometrics, Mouse Tracking, Behavioral Security, Identity Verification, Audit Logs and Settings in Chrome and Edge at 375px, 768px and 1440px. Check console, camera permissions and CORS errors.",
+    "fr": "Vérifiez Dashboard, Projects, Voting, Keyboard Biometrics, Mouse Tracking, Behavioral Security, Security Verification, Audit Logs et Settings dans Chrome et Edge, aux largeurs 375px, 768px et 1440px. Vérifiez la console, les permissions caméra et les erreurs CORS.",
+    "tr": "Kontrol paneli, projeler, oylama, klavye biyometrisi, fare takibi, davranışsal güvenlik, kimlik doğrulama, denetim kayıtları ve ayarları Chrome ve Edge’de 375px, 768px ve 1440px genişliklerde kontrol edin. Konsolu, kamera izinlerini ve CORS hatalarını kontrol edin."
+  },
+  "Vérifiez Dashboard, Projects, Voting, Keyboard Biometrics, Mouse Tracking, Behavioral Security, Security Verification, Audit Logs et Settings dans Chrome et Edge, aux largeurs 375px, 768px et 1440px. Vérifiez la console, les permissions caméra et les erreurs CORS.": {
+    "en": "Check Dashboard, Projects, Voting, Keyboard Biometrics, Mouse Tracking, Behavioral Security, Identity Verification, Audit Logs and Settings in Chrome and Edge at 375px, 768px and 1440px. Check console, camera permissions and CORS errors.",
+    "fr": "Vérifiez Dashboard, Projects, Voting, Keyboard Biometrics, Mouse Tracking, Behavioral Security, Security Verification, Audit Logs et Settings dans Chrome et Edge, aux largeurs 375px, 768px et 1440px. Vérifiez la console, les permissions caméra et les erreurs CORS.",
+    "tr": "Kontrol paneli, projeler, oylama, klavye biyometrisi, fare takibi, davranışsal güvenlik, kimlik doğrulama, denetim kayıtları ve ayarları Chrome ve Edge’de 375px, 768px ve 1440px genişliklerde kontrol edin. Konsolu, kamera izinlerini ve CORS hatalarını kontrol edin."
+  },
+  "These tests cannot be guaranteed from this environment: 127.0.0.1 refers to the computer running the browser.": {
+    "en": "These tests cannot be guaranteed from this environment: 127.0.0.1 refers to the computer running the browser.",
+    "fr": "Impossible de garantir ces tests depuis cet environnement : FastAPI sur 127.0.0.1 désigne l'ordinateur où tourne le navigateur.",
+    "tr": "Bu testler bu ortamdan garanti edilemez: 127.0.0.1 tarayıcının çalıştığı bilgisayarı ifade eder."
+  },
+  "Impossible de garantir ces tests depuis cet environnement : FastAPI sur 127.0.0.1 désigne l'ordinateur où tourne le navigateur.": {
+    "en": "These tests cannot be guaranteed from this environment: 127.0.0.1 refers to the computer running the browser.",
+    "fr": "Impossible de garantir ces tests depuis cet environnement : FastAPI sur 127.0.0.1 désigne l'ordinateur où tourne le navigateur.",
+    "tr": "Bu testler bu ortamdan garanti edilemez: 127.0.0.1 tarayıcının çalıştığı bilgisayarı ifade eder."
+  },
+  "ACTIVE": {
+    "en": "ACTIVE",
+    "fr": "ACTIVE",
+    "tr": "ETKİN"
+  },
+  "INACTIVE": {
+    "en": "INACTIVE",
+    "fr": "INACTIVE",
+    "tr": "ETKİN DEĞİL"
+  },
+  "STOPPED": {
+    "en": "STOPPED",
+    "fr": "TERMINÉE",
+    "tr": "DURDURULDU"
+  },
+  "TERMINÉE": {
+    "en": "STOPPED",
+    "fr": "TERMINÉE",
+    "tr": "DURDURULDU"
+  },
+  "UNVERIFIED": {
+    "en": "UNVERIFIED",
+    "fr": "NON VÉRIFIÉE",
+    "tr": "DOĞRULANMADI"
+  },
+  "NON VÉRIFIÉE": {
+    "en": "UNVERIFIED",
+    "fr": "NON VÉRIFIÉE",
+    "tr": "DOĞRULANMADI"
+  },
+  "NORMAL": {
+    "en": "NORMAL",
+    "fr": "NORMAL",
+    "tr": "NORMAL"
+  },
+  "SUSPICIOUS": {
+    "en": "SUSPICIOUS",
+    "fr": "SUSPECT",
+    "tr": "ŞÜPHELİ"
+  },
+  "SUSPECT": {
+    "en": "SUSPICIOUS",
+    "fr": "SUSPECT",
+    "tr": "ŞÜPHELİ"
+  },
+  "LOCKED": {
+    "en": "LOCKED",
+    "fr": "VERROUILLÉ",
+    "tr": "KİLİTLİ"
+  },
+  "VERROUILLÉ": {
+    "en": "LOCKED",
+    "fr": "VERROUILLÉ",
+    "tr": "KİLİTLİ"
+  },
+  "UNKNOWN": {
+    "en": "UNKNOWN",
+    "fr": "INCONNU",
+    "tr": "BİLİNMİYOR"
+  },
+  "INCONNU": {
+    "en": "UNKNOWN",
+    "fr": "INCONNU",
+    "tr": "BİLİNMİYOR"
+  },
+  "LOW": {
+    "en": "LOW",
+    "fr": "FAIBLE",
+    "tr": "DÜŞÜK"
+  },
+  "FAIBLE": {
+    "en": "LOW",
+    "fr": "FAIBLE",
+    "tr": "DÜŞÜK"
+  },
+  "MEDIUM": {
+    "en": "MEDIUM",
+    "fr": "MOYEN",
+    "tr": "ORTA"
+  },
+  "MOYEN": {
+    "en": "MEDIUM",
+    "fr": "MOYEN",
+    "tr": "ORTA"
+  },
+  "HIGH": {
+    "en": "HIGH",
+    "fr": "ÉLEVÉ",
+    "tr": "YÜKSEK"
+  },
+  "ÉLEVÉ": {
+    "en": "HIGH",
+    "fr": "ÉLEVÉ",
+    "tr": "YÜKSEK"
+  },
+  "CRITICAL": {
+    "en": "CRITICAL",
+    "fr": "CRITIQUE",
+    "tr": "KRİTİK"
+  },
+  "CRITIQUE": {
+    "en": "CRITICAL",
+    "fr": "CRITIQUE",
+    "tr": "KRİTİK"
+  },
+  "Success": {
+    "en": "Success",
+    "fr": "Succès",
+    "tr": "Başarılı"
+  },
+  "Succès": {
+    "en": "Success",
+    "fr": "Succès",
+    "tr": "Başarılı"
+  },
+  "Sent": {
+    "en": "Sent",
+    "fr": "Envoyé",
+    "tr": "Gönderildi"
+  },
+  "Envoyé": {
+    "en": "Sent",
+    "fr": "Envoyé",
+    "tr": "Gönderildi"
+  },
+  "Started": {
+    "en": "Started",
+    "fr": "Démarré",
+    "tr": "Başlatıldı"
+  },
+  "Démarré": {
+    "en": "Started",
+    "fr": "Démarré",
+    "tr": "Başlatıldı"
+  },
+  "Stopped": {
+    "en": "Stopped",
+    "fr": "Arrêté",
+    "tr": "Durduruldu"
+  },
+  "Arrêté": {
+    "en": "Stopped",
+    "fr": "Arrêté",
+    "tr": "Durduruldu"
+  },
+  "Info": {
+    "en": "Info",
+    "fr": "Information",
+    "tr": "Bilgi"
+  },
+  "Information": {
+    "en": "Info",
+    "fr": "Information",
+    "tr": "Bilgi"
+  },
+  "Language": {
+    "en": "Language",
+    "fr": "Langue",
+    "tr": "Dil"
+  },
+  "Langue": {
+    "en": "Language",
+    "fr": "Langue",
+    "tr": "Dil"
+  },
+  "per second · actual current session activity": {
+    "en": "per second · actual current session activity",
+    "fr": "par seconde · activité réelle de la session courante",
+    "tr": "saniyede · mevcut oturumun gerçek etkinliği"
+  },
+  "key presses": {
+    "en": "key presses",
+    "fr": "appuis",
+    "tr": "tuş basımı"
+  },
+  "movements": {
+    "en": "movements",
+    "fr": "mouvements",
+    "tr": "hareket"
+  },
+  "Interface de démonstration. L’authentification réelle sera intégrée ultérieurement.": {
+    "en": "Authenticated workspace. Behavioral verification depends on backend results.",
+    "fr": "Espace authentifié. La vérification comportementale dépend des résultats du backend.",
+    "tr": "Kimliği doğrulanmış çalışma alanı. Davranışsal doğrulama sunucu sonuçlarına bağlıdır."
+  },
+  "React et FastAPI. L'authentification est une démonstration. Les décisions et scores de sécurité doivent provenir du backend. Une interface utilisateur ne constitue pas à elle seule une protection de session.": {
+    "en": "React and FastAPI with JWT authentication. Security decisions and scores must come from the backend. The interface alone does not protect a session.",
+    "fr": "React et FastAPI avec authentification JWT. Les décisions et scores de sécurité doivent provenir du backend. L’interface seule ne protège pas une session.",
+    "tr": "JWT kimlik doğrulaması ile React ve FastAPI. Güvenlik kararları ve puanları sunucudan gelmelidir. Arayüz tek başına oturumu korumaz."
+  },
+  "Session locale de démonstration — non sécurisée": {
+    "en": "Active JWT session",
+    "fr": "Session JWT active",
+    "tr": "Etkin JWT oturumu"
+  },
+  "FastAPI accessible — GET / et GET /projects/ réussis": {
+    "en": "FastAPI reachable — GET /health and GET /projects/ succeeded",
+    "fr": "FastAPI accessible — GET /health et GET /projects/ réussis",
+    "tr": "FastAPI erişilebilir — GET /health ve GET /projects/ başarılı"
+  },
+  "Live Mouse Movement · Déplacez la souris ici.": {
+    "en": "Live Mouse Movement · Move the mouse here.",
+    "fr": "Mouvement en direct · Déplacez la souris ici.",
+    "tr": "Canlı fare hareketi · Fareyi burada hareket ettirin."
+  },
+  "SECUREVOTE / JOUR 06": {
+    "en": "Audit Logs",
+    "fr": "Journaux d’audit",
+    "tr": "Denetim kayıtları"
+  },
+  "SECUREVOTE / JOUR 05": {
+    "en": "Security Dashboard",
+    "fr": "Tableau de bord de sécurité",
+    "tr": "Güvenlik kontrol paneli"
+  },
+  "BEHAVIORAL BIOMETRICS · JOUR 2": {
+    "en": "Keyboard Behavioral Biometrics",
+    "fr": "Biométrie comportementale du clavier",
+    "tr": "Klavye davranışsal biyometrisi"
+  },
+  "Day 3 / Behavioral Biometrics": {
+    "en": "Mouse Tracking",
+    "fr": "Suivi de la souris",
+    "tr": "Fare takibi"
+  },
+  "Day 4 / Dual Modal Behavioral Biometrics": {
+    "en": "Behavioral Security",
+    "fr": "Sécurité comportementale",
+    "tr": "Davranışsal güvenlik"
+  },
+  "SecureVote / Day 7": {
+    "en": "Identity Verification",
+    "fr": "Vérification d’identité",
+    "tr": "Kimlik doğrulama"
+  },
+  "DAY 9 / INTEGRATION": {
+    "en": "API Integration Tests",
+    "fr": "Tests d’intégration API",
+    "tr": "API entegrasyon testleri"
+  },
+  "PROJECT": {
+    "en": "About",
+    "fr": "À propos",
+    "tr": "Hakkında"
+  },
+  "DIAGNOSTICS": {
+    "en": "System Status",
+    "fr": "État du système",
+    "tr": "Sistem durumu"
+  },
+  "/ seconde · activité réelle de la session courante": {
+    "en": "per second · actual current session activity",
+    "fr": "par seconde · activité réelle de la session courante",
+    "tr": "saniyede · mevcut oturumun gerçek etkinliği"
+  },
+  "appuis": {
+    "en": "key presses",
+    "fr": "appuis",
+    "tr": "tuş basımı"
+  },
+  "mouvements": {
+    "en": "movements",
+    "fr": "mouvements",
+    "tr": "hareket"
+  },
+  "Ready": {
+    "en": "Ready",
+    "fr": "Prêt",
+    "tr": "Hazır"
+  },
+  "Prêt": {
+    "en": "Ready",
+    "fr": "Prêt",
+    "tr": "Hazır"
+  },
+  "Verifying…": {
+    "en": "Verifying…",
+    "fr": "Vérification en cours…",
+    "tr": "Doğrulanıyor…"
+  },
+  "movement": {
+    "en": "movement",
+    "fr": "mouvement",
+    "tr": "hareket"
+  },
+  "mouvement": {
+    "en": "movement",
+    "fr": "mouvement",
+    "tr": "hareket"
+  },
+  "· Page": {
+    "en": "· Page",
+    "fr": "· Page",
+    "tr": "· Sayfa"
+  },
+  "idle": {
+    "en": "idle",
+    "fr": "en attente",
+    "tr": "beklemede"
+  },
+  "en attente": {
+    "en": "idle",
+    "fr": "en attente",
+    "tr": "beklemede"
+  },
+  "collecting": {
+    "en": "collecting",
+    "fr": "collecte en cours",
+    "tr": "veri toplanıyor"
+  },
+  "collecte en cours": {
+    "en": "collecting",
+    "fr": "collecte en cours",
+    "tr": "veri toplanıyor"
+  },
+  "stopped": {
+    "en": "stopped",
+    "fr": "arrêtée",
+    "tr": "durduruldu"
+  },
+  "arrêtée": {
+    "en": "stopped",
+    "fr": "arrêtée",
+    "tr": "durduruldu"
+  },
+  "Browser": {
+    "en": "Browser",
+    "fr": "Navigateur",
+    "tr": "Tarayıcı"
+  },
+  "Navigateur": {
+    "en": "Browser",
+    "fr": "Navigateur",
+    "tr": "Tarayıcı"
+  },
+  "Completed": {
+    "en": "Completed",
+    "fr": "Terminé",
+    "tr": "Tamamlandı"
+  },
+  "Terminé": {
+    "en": "Completed",
+    "fr": "Terminé",
+    "tr": "Tamamlandı"
+  },
+  "WARNING": {
+    "en": "WARNING",
+    "fr": "AVERTISSEMENT",
+    "tr": "UYARI"
+  },
+  "AVERTISSEMENT": {
+    "en": "WARNING",
+    "fr": "AVERTISSEMENT",
+    "tr": "UYARI"
+  },
+  "VERIFIED": {
+    "en": "VERIFIED",
+    "fr": "VÉRIFIÉ",
+    "tr": "DOĞRULANDI"
+  },
+  "VÉRIFIÉ": {
+    "en": "VERIFIED",
+    "fr": "VÉRIFIÉ",
+    "tr": "DOĞRULANDI"
+  },
+  "FAILED": {
+    "en": "FAILED",
+    "fr": "ÉCHEC",
+    "tr": "BAŞARISIZ"
+  },
+  "ÉCHEC": {
+    "en": "FAILED",
+    "fr": "ÉCHEC",
+    "tr": "BAŞARISIZ"
+  },
+  "Dual-modal collection started": {
+    "en": "Dual-modal collection started",
+    "fr": "Collecte bimodale démarrée",
+    "tr": "Çift modlu veri toplama başlatıldı"
+  },
+  "Collecte bimodale démarrée": {
+    "en": "Dual-modal collection started",
+    "fr": "Collecte bimodale démarrée",
+    "tr": "Çift modlu veri toplama başlatıldı"
+  },
+  "Dual-modal collection stopped": {
+    "en": "Dual-modal collection stopped",
+    "fr": "Collecte bimodale arrêtée",
+    "tr": "Çift modlu veri toplama durduruldu"
+  },
+  "Collecte bimodale arrêtée": {
+    "en": "Dual-modal collection stopped",
+    "fr": "Collecte bimodale arrêtée",
+    "tr": "Çift modlu veri toplama durduruldu"
+  },
+  "Telemetry API request accepted": {
+    "en": "Telemetry API request accepted",
+    "fr": "Requête de télémétrie acceptée",
+    "tr": "Telemetri API isteği kabul edildi"
+  },
+  "Requête de télémétrie acceptée": {
+    "en": "Telemetry API request accepted",
+    "fr": "Requête de télémétrie acceptée",
+    "tr": "Telemetri API isteği kabul edildi"
+  },
+  "Health": {
+    "en": "Health",
+    "fr": "Santé du serveur",
+    "tr": "Sunucu sağlığı"
+  },
+  "Santé du serveur": {
+    "en": "Health",
+    "fr": "Santé du serveur",
+    "tr": "Sunucu sağlığı"
+  },
+  "Projects": {
+    "en": "Projects",
+    "fr": "Projets",
+    "tr": "Projeler"
+  },
+  "Projets": {
+    "en": "Projects",
+    "fr": "Projets",
+    "tr": "Projeler"
+  },
+  "Interactive liveness": {
+    "en": "Interactive liveness",
+    "fr": "Vivacité interactive",
+    "tr": "Etkileşimli canlılık"
+  },
+  "Vivacité interactive": {
+    "en": "Interactive liveness",
+    "fr": "Vivacité interactive",
+    "tr": "Etkileşimli canlılık"
+  },
+  "Telemetry": {
+    "en": "Telemetry",
+    "fr": "Télémétrie",
+    "tr": "Telemetri"
+  },
+  "Télémétrie": {
+    "en": "Telemetry",
+    "fr": "Télémétrie",
+    "tr": "Telemetri"
+  },
+  "Username already exists. Choose another username.": {
+    "en": "Username already exists. Choose another username.",
+    "fr": "Ce nom d’utilisateur existe déjà. Choisissez-en un autre.",
+    "tr": "Bu kullanıcı adı zaten var. Başka bir kullanıcı adı seçin."
+  },
+  "Ce nom d’utilisateur existe déjà. Choisissez-en un autre.": {
+    "en": "Username already exists. Choose another username.",
+    "fr": "Ce nom d’utilisateur existe déjà. Choisissez-en un autre.",
+    "tr": "Bu kullanıcı adı zaten var. Başka bir kullanıcı adı seçin."
+  },
+  "Signed in": {
+    "en": "Signed in",
+    "fr": "Connecté",
+    "tr": "Oturum açıldı"
+  },
+  "Connecté": {
+    "en": "Signed in",
+    "fr": "Connecté",
+    "tr": "Oturum açıldı"
+  },
+  "Signed out": {
+    "en": "Signed out",
+    "fr": "Déconnecté",
+    "tr": "Oturum kapalı"
+  },
+  "Déconnecté": {
+    "en": "Signed out",
+    "fr": "Déconnecté",
+    "tr": "Oturum kapalı"
+  },
+  "Behavior normal": {
+    "en": "Behavior normal",
+    "fr": "Comportement normal",
+    "tr": "Davranış normal"
+  },
+  "Comportement normal": {
+    "en": "Behavior normal",
+    "fr": "Comportement normal",
+    "tr": "Davranış normal"
+  },
+  "Security warning": {
+    "en": "Security warning",
+    "fr": "Alerte de sécurité",
+    "tr": "Güvenlik uyarısı"
+  },
+  "Alerte de sécurité": {
+    "en": "Security warning",
+    "fr": "Alerte de sécurité",
+    "tr": "Güvenlik uyarısı"
+  },
+  "Verification required": {
+    "en": "Verification required",
+    "fr": "Vérification requise",
+    "tr": "Doğrulama gerekli"
+  },
+  "Vérification requise": {
+    "en": "Verification required",
+    "fr": "Vérification requise",
+    "tr": "Doğrulama gerekli"
+  },
+  "Session locked": {
+    "en": "Session locked",
+    "fr": "Session verrouillée",
+    "tr": "Oturum kilitli"
+  },
+  "Session verrouillée": {
+    "en": "Session locked",
+    "fr": "Session verrouillée",
+    "tr": "Oturum kilitli"
+  },
+  "Signed in. Behavioral verification has not been performed.": {
+    "en": "Signed in. Behavioral verification has not been performed.",
+    "fr": "Vous êtes connecté. La vérification comportementale n’a pas été effectuée.",
+    "tr": "Oturum açıldı. Davranışsal doğrulama yapılmadı."
+  },
+  "Vous êtes connecté. La vérification comportementale n’a pas été effectuée.": {
+    "en": "Signed in. Behavioral verification has not been performed.",
+    "fr": "Vous êtes connecté. La vérification comportementale n’a pas été effectuée.",
+    "tr": "Oturum açıldı. Davranışsal doğrulama yapılmadı."
+  },
+  "Start a keyboard and mouse collection, then send it for analysis.": {
+    "en": "Start a keyboard and mouse collection, then send it for analysis.",
+    "fr": "Lancez une collecte clavier et souris, puis envoyez-la pour analyse.",
+    "tr": "Klavye ve fare verilerini toplayın, ardından analiz için gönderin."
+  },
+  "Server response received. Behavioral identity verification is unavailable.": {
+    "en": "Server response received. Behavioral identity verification is unavailable.",
+    "fr": "Réponse du serveur reçue. La vérification comportementale de l’identité est indisponible.",
+    "tr": "Sunucu yanıtı alındı. Davranışsal kimlik doğrulaması kullanılamıyor."
+  },
+  "Learning your habits. More keyboard and mouse sessions are needed.": {
+    "en": "Learning your habits. More keyboard and mouse sessions are needed.",
+    "fr": "Apprentissage de vos habitudes. D’autres sessions clavier et souris sont nécessaires.",
+    "tr": "Alışkanlıklarınız öğreniliyor. Daha fazla klavye ve fare oturumu gerekiyor."
+  },
+  "Collect more keyboard and mouse samples, then send your session.": {
+    "en": "Collect more keyboard and mouse samples, then send your session.",
+    "fr": "Collectez davantage de mesures clavier et souris, puis envoyez votre session.",
+    "tr": "Daha fazla klavye ve fare örneği toplayıp oturumunuzu gönderin."
+  },
+  "No significant behavioral deviation detected. Identity remains unverified.": {
+    "en": "No significant behavioral deviation detected. Identity remains unverified.",
+    "fr": "Aucun écart comportemental significatif détecté. L’identité reste non vérifiée.",
+    "tr": "Önemli bir davranış sapması algılanmadı. Kimlik doğrulanmış değildir."
+  },
+  "A behavioral deviation was detected. Review is recommended; identity remains unverified.": {
+    "en": "A behavioral deviation was detected. Review is recommended; identity remains unverified.",
+    "fr": "Un écart comportemental a été détecté. Une vérification est conseillée ; l’identité reste non vérifiée.",
+    "tr": "Davranış sapması algılandı. İnceleme önerilir; kimlik doğrulanmış değildir."
+  },
+  "No calibrated confidence score is available": {
+    "en": "No calibrated confidence score is available",
+    "fr": "Aucun score de confiance calibré disponible",
+    "tr": "Kalibre edilmiş güven puanı mevcut değil"
+  }
+}

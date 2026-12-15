@@ -1,0 +1,10 @@
+**/.venv/
+**/node_modules/
+**/__pycache__/
+**/.pytest_cache/
+**/.env
+**/*.db
+**/dist/
+**/.env.local
+.behaviorguard-logs/
+**/test-results/

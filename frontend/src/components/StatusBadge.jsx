@@ -1,0 +1,2 @@
+import { translate, translateNode, useLanguage } from '../i18n/index.js';
+export default function StatusBadge({status='UNKNOWN'}) { useLanguage(); const colors={NORMAL:'text-emerald-300 border-emerald-500/30',VERIFIED:'text-emerald-300 border-emerald-500/30',WARNING:'text-amber-300 border-amber-500/30',SUSPICIOUS:'text-rose-300 border-rose-500/30',LOCKED:'text-rose-300 border-rose-500/30'};return <span className={`inline-flex rounded-full border px-3 py-1 text-xs ${colors[status]||'text-slate-300 border-white/20'}`}>{translateNode(status)}</span>;}
